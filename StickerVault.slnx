@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/StickerVault.Core/StickerVault.Core.csproj" />
+    <Project Path="src/StickerVault.Web/StickerVault.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/StickerVault.E2ETests/StickerVault.E2ETests.csproj" />
+    <Project Path="tests/StickerVault.UnitTests/StickerVault.UnitTests.csproj" />
+  </Folder>
+</Solution>

@@ -72,7 +72,7 @@ mkdir -p tasks/current/stickervault
 ## ⚠️ Gotchas
 
 1. **🚫 `git push` FORBIDDEN** — only `git add` + `git commit`.
-2. **Template rename first**: run `./scripts/init-app.sh StickerVault` before any code. Verify zero remaining `CopilotBlazorTemplate` strings.
+2. **Template rename first**: run `./scripts/init-app.sh StickerVault` before any code. Verify zero remaining `StickerVault` strings.
 3. **`dotnet new sln`** creates `.slnx` in .NET 10. Use `dotnet sln add`, not `dotnet slnx add`.
 4. **`dotnet-ef`**: install globally → `dotnet tool install --global dotnet-ef`.
 5. **Three Playwright packages**: `@playwright/cli` (npm), `Microsoft.Playwright` (NuGet), `playwright` (npm for demo script).
@@ -96,7 +96,7 @@ mkdir -p tasks/current/stickervault
 ```bash
 ./scripts/init-app.sh StickerVault
 ```
-Gate before continuing: `grep -rIlq CopilotBlazorTemplate . --exclude-dir={.git,bin,obj,node_modules}` must return no matches, and `dotnet build` must be green. Commit: `chore: initialize app as StickerVault`.
+Gate before continuing: `grep -rIlq StickerVault . --exclude-dir={.git,bin,obj,node_modules}` must return no matches, and `dotnet build` must be green. Commit: `chore: initialize app as StickerVault`.
 
 **Supply chain hardening**:
 - `.npmrc`: `min-release-age=15`
@@ -365,7 +365,7 @@ jobs:
 **`.github/agents/dev.agent.md`** + **`test.agent.md`**: Agent configs referencing StickerVault paths.
 **`docs/screenshots.config.json`**: Update pages list (home, dashboard, collection, trade, proposals).
 
-**Checkpoint**: `dotnet test` passes, all files reference StickerVault paths (not CopilotBlazorTemplate).
+**Checkpoint**: `dotnet test` passes, all files reference StickerVault paths (not StickerVault).
 
 ---
 
@@ -384,7 +384,7 @@ jobs:
 
 ## Final Verification
 
-**Verify**: `dotnet build` ✓ · `dotnet test` all pass ✓ · screenshots (5) ✓ · demo video ✓ · ci.yml ✓ · AGENTS.md accurate ✓ · no `CopilotBlazorTemplate` strings ✓
+**Verify**: `dotnet build` ✓ · `dotnet test` all pass ✓ · screenshots (5) ✓ · demo video ✓ · ci.yml ✓ · AGENTS.md accurate ✓ · no `StickerVault` strings ✓
 
 **PR body**: Create `docs/PR_BODY.md` with screenshots table. Apply: `gh pr edit $PR --body-file docs/PR_BODY.md`
 
