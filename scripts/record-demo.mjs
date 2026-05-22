@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Demo video recorder for Copilot Blazor Template.
+ * Demo video recorder for StickerVault.
  * 
  * Usage:
  *   1. Start the app: dotnet run --project src/StickerVault.Web --urls http://localhost:5177
@@ -46,10 +46,10 @@ async function main() {
   // Title
   await page.goto(BASE);
   await page.waitForLoadState('networkidle');
-  await showBanner(page, '🚀 Copilot Blazor Template — Demo', 3000);
+  await showBanner(page, '🃏 StickerVault — Demo', 3000);
 
   // Landing
-  await showBanner(page, 'Landing Page — Public, no auth required');
+  await showBanner(page, 'Landing Page — Collect. Trade. Complete.');
   await page.waitForTimeout(1500);
 
   // Login page
@@ -58,10 +58,10 @@ async function main() {
   await page.waitForLoadState('networkidle');
   await page.waitForTimeout(1500);
 
-  // Login as admin
-  await showBanner(page, 'Logging in as Admin (admin@template.local)');
-  await page.fill('input[name="Input.Email"]', 'admin@template.local');
-  await page.fill('input[name="Input.Password"]', 'Admin123!');
+  // Login as user
+  await showBanner(page, 'Logging in as User (user@template.local)');
+  await page.fill('input[name="Input.Email"]', 'user@template.local');
+  await page.fill('input[name="Input.Password"]', 'User123!');
   await page.waitForTimeout(1000);
   await page.click('button[type="submit"]');
   await page.waitForURL('**/dashboard**', { timeout: 15000 }).catch(() => {});
@@ -69,15 +69,25 @@ async function main() {
   await page.waitForTimeout(1000);
 
   // Dashboard
-  await showBanner(page, 'Dashboard — Authenticated users only');
+  await showBanner(page, 'Dashboard — Collection stats at a glance');
   await page.waitForTimeout(2000);
 
-  // Admin
-  await showBanner(page, 'Navigating to Admin Panel...');
-  await page.goto(`${BASE}/admin`);
+  // Collection
+  await showBanner(page, 'My Collection — Track 200 stickers');
+  await page.goto(`${BASE}/collection`);
   await page.waitForLoadState('networkidle');
-  await page.waitForTimeout(1000);
-  await showBanner(page, 'Admin Panel — Admin role required');
+  await page.waitForTimeout(2000);
+
+  // Trade Board
+  await showBanner(page, 'Trade Board — Find stickers to swap');
+  await page.goto(`${BASE}/trade`);
+  await page.waitForLoadState('networkidle');
+  await page.waitForTimeout(2000);
+
+  // Trade Proposals
+  await showBanner(page, 'Trade Proposals — Manage incoming & outgoing');
+  await page.goto(`${BASE}/trade/proposals`);
+  await page.waitForLoadState('networkidle');
   await page.waitForTimeout(2000);
 
   // Logout
@@ -89,12 +99,29 @@ async function main() {
   } else {
     await page.goto(`${BASE}/Account/Logout`);
   }
+  await page.waitForTimeout(1500);
+
+  // Login as admin
+  await page.goto(`${BASE}/Account/Login`);
+  await page.waitForLoadState('networkidle');
+  await showBanner(page, 'Logging in as Admin');
+  await page.fill('input[name="Input.Email"]', 'admin@template.local');
+  await page.fill('input[name="Input.Password"]', 'Admin123!');
+  await page.waitForTimeout(1000);
+  await page.click('button[type="submit"]');
+  await page.waitForURL('**/dashboard**', { timeout: 15000 }).catch(() => {});
+  await page.waitForLoadState('networkidle');
+
+  // Admin Catalog
+  await showBanner(page, 'Admin Catalog — Manage sticker catalog');
+  await page.goto(`${BASE}/admin`);
+  await page.waitForLoadState('networkidle');
   await page.waitForTimeout(2000);
 
-  // Back to landing
+  // Closing
   await page.goto(BASE);
   await page.waitForLoadState('networkidle');
-  await showBanner(page, '✅ Built with GitHub Copilot', 3000);
+  await showBanner(page, '✅ Collect. Trade. Complete.', 3000);
 
   // Save video
   await page.close();
@@ -107,7 +134,7 @@ async function main() {
   const videoFile = files.find(f => f.endsWith('.webm'));
   if (videoFile) {
     fs.mkdirSync(DEMO_DIR, { recursive: true });
-    const dest = path.join(DEMO_DIR, 'copilot-blazor-template-demo.webm');
+    const dest = path.join(DEMO_DIR, 'stickervault-demo.webm');
     fs.copyFileSync(path.join(TMP_DIR, videoFile), dest);
     console.log(`✓ Demo video saved: ${dest}`);
   } else {
