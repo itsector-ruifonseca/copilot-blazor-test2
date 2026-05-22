@@ -247,1800 +247,1800 @@ namespace StickerVault.Core.Migrations
                             Id = 1,
                             Name = "Sticker #1",
                             Number = 1,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-1.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 2,
                             Name = "Sticker #2",
                             Number = 2,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-2.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 3,
                             Name = "Sticker #3",
                             Number = 3,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-3.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 4,
                             Name = "Sticker #4",
                             Number = 4,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-4.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 5,
                             Name = "Sticker #5",
                             Number = 5,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-5.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 6,
                             Name = "Sticker #6",
                             Number = 6,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-6.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 7,
                             Name = "Sticker #7",
                             Number = 7,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-7.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 8,
                             Name = "Sticker #8",
                             Number = 8,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-8.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 9,
                             Name = "Sticker #9",
                             Number = 9,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-9.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 10,
                             Name = "Sticker #10",
                             Number = 10,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-10.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 11,
                             Name = "Sticker #11",
                             Number = 11,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-11.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 12,
                             Name = "Sticker #12",
                             Number = 12,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-12.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 13,
                             Name = "Sticker #13",
                             Number = 13,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-13.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 14,
                             Name = "Sticker #14",
                             Number = 14,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-14.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 15,
                             Name = "Sticker #15",
                             Number = 15,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-15.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 16,
                             Name = "Sticker #16",
                             Number = 16,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-16.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 17,
                             Name = "Sticker #17",
                             Number = 17,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-17.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 18,
                             Name = "Sticker #18",
                             Number = 18,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-18.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 19,
                             Name = "Sticker #19",
                             Number = 19,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-19.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 20,
                             Name = "Sticker #20",
                             Number = 20,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-20.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 21,
                             Name = "Sticker #21",
                             Number = 21,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-21.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 22,
                             Name = "Sticker #22",
                             Number = 22,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-22.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 23,
                             Name = "Sticker #23",
                             Number = 23,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-23.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 24,
                             Name = "Sticker #24",
                             Number = 24,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-24.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 25,
                             Name = "Sticker #25",
                             Number = 25,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-25.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 26,
                             Name = "Sticker #26",
                             Number = 26,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-26.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 27,
                             Name = "Sticker #27",
                             Number = 27,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-27.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 28,
                             Name = "Sticker #28",
                             Number = 28,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-28.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 29,
                             Name = "Sticker #29",
                             Number = 29,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-29.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 30,
                             Name = "Sticker #30",
                             Number = 30,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-30.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 31,
                             Name = "Sticker #31",
                             Number = 31,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-31.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 32,
                             Name = "Sticker #32",
                             Number = 32,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-32.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 33,
                             Name = "Sticker #33",
                             Number = 33,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-33.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 34,
                             Name = "Sticker #34",
                             Number = 34,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-34.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 35,
                             Name = "Sticker #35",
                             Number = 35,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-35.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 36,
                             Name = "Sticker #36",
                             Number = 36,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-36.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 37,
                             Name = "Sticker #37",
                             Number = 37,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-37.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 38,
                             Name = "Sticker #38",
                             Number = 38,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-38.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 39,
                             Name = "Sticker #39",
                             Number = 39,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-39.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 40,
                             Name = "Sticker #40",
                             Number = 40,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-40.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 41,
                             Name = "Sticker #41",
                             Number = 41,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-41.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 42,
                             Name = "Sticker #42",
                             Number = 42,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-42.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 43,
                             Name = "Sticker #43",
                             Number = 43,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-43.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 44,
                             Name = "Sticker #44",
                             Number = 44,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-44.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 45,
                             Name = "Sticker #45",
                             Number = 45,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-45.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 46,
                             Name = "Sticker #46",
                             Number = 46,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-46.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 47,
                             Name = "Sticker #47",
                             Number = 47,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-47.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 48,
                             Name = "Sticker #48",
                             Number = 48,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-48.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 49,
                             Name = "Sticker #49",
                             Number = 49,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-49.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 50,
                             Name = "Sticker #50",
                             Number = 50,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-50.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 51,
                             Name = "Sticker #51",
                             Number = 51,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-51.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 52,
                             Name = "Sticker #52",
                             Number = 52,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-52.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 53,
                             Name = "Sticker #53",
                             Number = 53,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-53.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 54,
                             Name = "Sticker #54",
                             Number = 54,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-54.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 55,
                             Name = "Sticker #55",
                             Number = 55,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-55.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 56,
                             Name = "Sticker #56",
                             Number = 56,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-56.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 57,
                             Name = "Sticker #57",
                             Number = 57,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-57.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 58,
                             Name = "Sticker #58",
                             Number = 58,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-58.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 59,
                             Name = "Sticker #59",
                             Number = 59,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-59.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 60,
                             Name = "Sticker #60",
                             Number = 60,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-60.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 61,
                             Name = "Sticker #61",
                             Number = 61,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-61.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 62,
                             Name = "Sticker #62",
                             Number = 62,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-62.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 63,
                             Name = "Sticker #63",
                             Number = 63,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-63.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 64,
                             Name = "Sticker #64",
                             Number = 64,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-64.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 65,
                             Name = "Sticker #65",
                             Number = 65,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-65.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 66,
                             Name = "Sticker #66",
                             Number = 66,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-66.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 67,
                             Name = "Sticker #67",
                             Number = 67,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-67.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 68,
                             Name = "Sticker #68",
                             Number = 68,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-68.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 69,
                             Name = "Sticker #69",
                             Number = 69,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-69.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 70,
                             Name = "Sticker #70",
                             Number = 70,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-70.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 71,
                             Name = "Sticker #71",
                             Number = 71,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-71.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 72,
                             Name = "Sticker #72",
                             Number = 72,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-72.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 73,
                             Name = "Sticker #73",
                             Number = 73,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-73.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 74,
                             Name = "Sticker #74",
                             Number = 74,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-74.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 75,
                             Name = "Sticker #75",
                             Number = 75,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-75.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 76,
                             Name = "Sticker #76",
                             Number = 76,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-76.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 77,
                             Name = "Sticker #77",
                             Number = 77,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-77.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 78,
                             Name = "Sticker #78",
                             Number = 78,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-78.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 79,
                             Name = "Sticker #79",
                             Number = 79,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-79.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 80,
                             Name = "Sticker #80",
                             Number = 80,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-80.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 81,
                             Name = "Sticker #81",
                             Number = 81,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-81.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 82,
                             Name = "Sticker #82",
                             Number = 82,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-82.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 83,
                             Name = "Sticker #83",
                             Number = 83,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-83.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 84,
                             Name = "Sticker #84",
                             Number = 84,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-84.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 85,
                             Name = "Sticker #85",
                             Number = 85,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-85.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 86,
                             Name = "Sticker #86",
                             Number = 86,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-86.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 87,
                             Name = "Sticker #87",
                             Number = 87,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-87.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 88,
                             Name = "Sticker #88",
                             Number = 88,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-88.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 89,
                             Name = "Sticker #89",
                             Number = 89,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-89.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 90,
                             Name = "Sticker #90",
                             Number = 90,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-90.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 91,
                             Name = "Sticker #91",
                             Number = 91,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-91.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 92,
                             Name = "Sticker #92",
                             Number = 92,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-92.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 93,
                             Name = "Sticker #93",
                             Number = 93,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-93.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 94,
                             Name = "Sticker #94",
                             Number = 94,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-94.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 95,
                             Name = "Sticker #95",
                             Number = 95,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-95.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 96,
                             Name = "Sticker #96",
                             Number = 96,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-96.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 97,
                             Name = "Sticker #97",
                             Number = 97,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-97.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 98,
                             Name = "Sticker #98",
                             Number = 98,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-98.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 99,
                             Name = "Sticker #99",
                             Number = 99,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-99.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 100,
                             Name = "Sticker #100",
                             Number = 100,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-100.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 101,
                             Name = "Sticker #101",
                             Number = 101,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-101.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 102,
                             Name = "Sticker #102",
                             Number = 102,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-102.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 103,
                             Name = "Sticker #103",
                             Number = 103,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-103.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 104,
                             Name = "Sticker #104",
                             Number = 104,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-104.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 105,
                             Name = "Sticker #105",
                             Number = 105,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-105.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 106,
                             Name = "Sticker #106",
                             Number = 106,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-106.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 107,
                             Name = "Sticker #107",
                             Number = 107,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-107.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 108,
                             Name = "Sticker #108",
                             Number = 108,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-108.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 109,
                             Name = "Sticker #109",
                             Number = 109,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-109.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 110,
                             Name = "Sticker #110",
                             Number = 110,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-110.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 111,
                             Name = "Sticker #111",
                             Number = 111,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-111.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 112,
                             Name = "Sticker #112",
                             Number = 112,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-112.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 113,
                             Name = "Sticker #113",
                             Number = 113,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-113.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 114,
                             Name = "Sticker #114",
                             Number = 114,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-114.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 115,
                             Name = "Sticker #115",
                             Number = 115,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-115.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 116,
                             Name = "Sticker #116",
                             Number = 116,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-116.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 117,
                             Name = "Sticker #117",
                             Number = 117,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-117.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 118,
                             Name = "Sticker #118",
                             Number = 118,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-118.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 119,
                             Name = "Sticker #119",
                             Number = 119,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-119.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 120,
                             Name = "Sticker #120",
                             Number = 120,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-120.svg",
                             Rarity = 0,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 121,
                             Name = "Sticker #121",
                             Number = 121,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-121.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 122,
                             Name = "Sticker #122",
                             Number = 122,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-122.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 123,
                             Name = "Sticker #123",
                             Number = 123,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-123.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 124,
                             Name = "Sticker #124",
                             Number = 124,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-124.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 125,
                             Name = "Sticker #125",
                             Number = 125,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-125.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 126,
                             Name = "Sticker #126",
                             Number = 126,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-126.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 127,
                             Name = "Sticker #127",
                             Number = 127,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-127.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 128,
                             Name = "Sticker #128",
                             Number = 128,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-128.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 129,
                             Name = "Sticker #129",
                             Number = 129,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-129.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 130,
                             Name = "Sticker #130",
                             Number = 130,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-130.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 131,
                             Name = "Sticker #131",
                             Number = 131,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-131.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 132,
                             Name = "Sticker #132",
                             Number = 132,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-132.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 133,
                             Name = "Sticker #133",
                             Number = 133,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-133.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 134,
                             Name = "Sticker #134",
                             Number = 134,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-134.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 135,
                             Name = "Sticker #135",
                             Number = 135,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-135.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 136,
                             Name = "Sticker #136",
                             Number = 136,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-136.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 137,
                             Name = "Sticker #137",
                             Number = 137,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-137.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 138,
                             Name = "Sticker #138",
                             Number = 138,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-138.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 139,
                             Name = "Sticker #139",
                             Number = 139,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-139.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 140,
                             Name = "Sticker #140",
                             Number = 140,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-140.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 141,
                             Name = "Sticker #141",
                             Number = 141,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-141.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 142,
                             Name = "Sticker #142",
                             Number = 142,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-142.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 143,
                             Name = "Sticker #143",
                             Number = 143,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-143.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 144,
                             Name = "Sticker #144",
                             Number = 144,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-144.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 145,
                             Name = "Sticker #145",
                             Number = 145,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-145.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 146,
                             Name = "Sticker #146",
                             Number = 146,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-146.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 147,
                             Name = "Sticker #147",
                             Number = 147,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-147.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 148,
                             Name = "Sticker #148",
                             Number = 148,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-148.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 149,
                             Name = "Sticker #149",
                             Number = 149,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-149.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 150,
                             Name = "Sticker #150",
                             Number = 150,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-150.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 151,
                             Name = "Sticker #151",
                             Number = 151,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-151.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 152,
                             Name = "Sticker #152",
                             Number = 152,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-152.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 153,
                             Name = "Sticker #153",
                             Number = 153,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-153.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 154,
                             Name = "Sticker #154",
                             Number = 154,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-154.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 155,
                             Name = "Sticker #155",
                             Number = 155,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-155.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 156,
                             Name = "Sticker #156",
                             Number = 156,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-156.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 157,
                             Name = "Sticker #157",
                             Number = 157,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-157.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 158,
                             Name = "Sticker #158",
                             Number = 158,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-158.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 159,
                             Name = "Sticker #159",
                             Number = 159,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-159.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 160,
                             Name = "Sticker #160",
                             Number = 160,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-160.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 161,
                             Name = "Sticker #161",
                             Number = 161,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-161.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 162,
                             Name = "Sticker #162",
                             Number = 162,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-162.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 163,
                             Name = "Sticker #163",
                             Number = 163,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-163.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 164,
                             Name = "Sticker #164",
                             Number = 164,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-164.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 165,
                             Name = "Sticker #165",
                             Number = 165,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-165.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 166,
                             Name = "Sticker #166",
                             Number = 166,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-166.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 167,
                             Name = "Sticker #167",
                             Number = 167,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-167.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 168,
                             Name = "Sticker #168",
                             Number = 168,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-168.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 169,
                             Name = "Sticker #169",
                             Number = 169,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-169.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 170,
                             Name = "Sticker #170",
                             Number = 170,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-170.svg",
                             Rarity = 1,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 171,
                             Name = "Sticker #171",
                             Number = 171,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-171.svg",
                             Rarity = 2,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 172,
                             Name = "Sticker #172",
                             Number = 172,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-172.svg",
                             Rarity = 2,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 173,
                             Name = "Sticker #173",
                             Number = 173,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-173.svg",
                             Rarity = 2,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 174,
                             Name = "Sticker #174",
                             Number = 174,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-174.svg",
                             Rarity = 2,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 175,
                             Name = "Sticker #175",
                             Number = 175,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-175.svg",
                             Rarity = 2,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 176,
                             Name = "Sticker #176",
                             Number = 176,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-176.svg",
                             Rarity = 2,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 177,
                             Name = "Sticker #177",
                             Number = 177,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-177.svg",
                             Rarity = 2,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 178,
                             Name = "Sticker #178",
                             Number = 178,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-178.svg",
                             Rarity = 2,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 179,
                             Name = "Sticker #179",
                             Number = 179,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-179.svg",
                             Rarity = 2,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 180,
                             Name = "Sticker #180",
                             Number = 180,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-180.svg",
                             Rarity = 2,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 181,
                             Name = "Sticker #181",
                             Number = 181,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-181.svg",
                             Rarity = 2,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 182,
                             Name = "Sticker #182",
                             Number = 182,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-182.svg",
                             Rarity = 2,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 183,
                             Name = "Sticker #183",
                             Number = 183,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-183.svg",
                             Rarity = 2,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 184,
                             Name = "Sticker #184",
                             Number = 184,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-184.svg",
                             Rarity = 2,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 185,
                             Name = "Sticker #185",
                             Number = 185,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-185.svg",
                             Rarity = 2,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 186,
                             Name = "Sticker #186",
                             Number = 186,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-186.svg",
                             Rarity = 2,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 187,
                             Name = "Sticker #187",
                             Number = 187,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-187.svg",
                             Rarity = 2,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 188,
                             Name = "Sticker #188",
                             Number = 188,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-188.svg",
                             Rarity = 2,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 189,
                             Name = "Sticker #189",
                             Number = 189,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-189.svg",
                             Rarity = 2,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 190,
                             Name = "Sticker #190",
                             Number = 190,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-190.svg",
                             Rarity = 2,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 191,
                             Name = "Sticker #191",
                             Number = 191,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-191.svg",
                             Rarity = 3,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 192,
                             Name = "Sticker #192",
                             Number = 192,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-192.svg",
                             Rarity = 3,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 193,
                             Name = "Sticker #193",
                             Number = 193,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-193.svg",
                             Rarity = 3,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 194,
                             Name = "Sticker #194",
                             Number = 194,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-194.svg",
                             Rarity = 3,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 195,
                             Name = "Sticker #195",
                             Number = 195,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-195.svg",
                             Rarity = 3,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 196,
                             Name = "Sticker #196",
                             Number = 196,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-196.svg",
                             Rarity = 3,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 197,
                             Name = "Sticker #197",
                             Number = 197,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-197.svg",
                             Rarity = 3,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 198,
                             Name = "Sticker #198",
                             Number = 198,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-198.svg",
                             Rarity = 3,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 199,
                             Name = "Sticker #199",
                             Number = 199,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-199.svg",
                             Rarity = 3,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         },
                         new
                         {
                             Id = 200,
                             Name = "Sticker #200",
                             Number = 200,
-                            PictureUrl = "/images/stickers/placeholder.png",
+                            PictureUrl = "/images/stickers/sticker-200.svg",
                             Rarity = 3,
-                            SeriesName = "World Cup 2026"
+                            SeriesName = "Portugal Football 2026"
                         });
                 });
 

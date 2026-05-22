@@ -1,0 +1,2038 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - navigation [ref=e3]:
+      - generic [ref=e4]: 🃏 StickerVault
+      - generic [ref=e5]:
+        - link "Dashboard" [ref=e6] [cursor=pointer]:
+          - /url: /dashboard
+        - link "My Collection" [ref=e7] [cursor=pointer]:
+          - /url: /collection
+        - link "Trade Board" [ref=e8] [cursor=pointer]:
+          - /url: /trade
+        - link "My Proposals" [ref=e9] [cursor=pointer]:
+          - /url: /trade/proposals
+      - generic [ref=e10]:
+        - generic [ref=e11]: Demo User
+        - button "Logout" [ref=e13] [cursor=pointer]
+    - main [ref=e14]:
+      - heading "My Collection" [active] [level=1] [ref=e15]
+      - generic [ref=e16]:
+        - textbox "Search by name or number..." [ref=e17]
+        - combobox [ref=e18]:
+          - option "All Rarities" [selected]
+          - option "Common"
+          - option "Uncommon"
+          - option "Rare"
+          - option "Ultra Rare"
+        - generic [ref=e19] [cursor=pointer]:
+          - checkbox "Only Owned" [ref=e20]
+          - text: Only Owned
+        - generic [ref=e21] [cursor=pointer]:
+          - checkbox "Only Missing" [ref=e22]
+          - text: Only Missing
+      - generic [ref=e23]:
+        - generic [ref=e24]:
+          - 'img "Sticker #1" [ref=e25]'
+          - generic [ref=e26]: "#1"
+          - generic [ref=e27]: "Sticker #1"
+          - generic [ref=e28]: Common
+          - generic [ref=e29]:
+            - generic [ref=e30]: "Owned:"
+            - button "−" [disabled] [ref=e31]
+            - generic [ref=e32]: "0"
+            - button "+" [ref=e33] [cursor=pointer]
+        - generic [ref=e34]:
+          - 'img "Sticker #2" [ref=e35]'
+          - generic [ref=e36]: "#2"
+          - generic [ref=e37]: "Sticker #2"
+          - generic [ref=e38]: Common
+          - generic [ref=e39]:
+            - generic [ref=e40]: "Owned:"
+            - button "−" [disabled] [ref=e41]
+            - generic [ref=e42]: "0"
+            - button "+" [ref=e43] [cursor=pointer]
+        - generic [ref=e44]:
+          - 'img "Sticker #3" [ref=e45]'
+          - generic [ref=e46]: "#3"
+          - generic [ref=e47]: "Sticker #3"
+          - generic [ref=e48]: Common
+          - generic [ref=e49]:
+            - generic [ref=e50]: "Owned:"
+            - button "−" [disabled] [ref=e51]
+            - generic [ref=e52]: "0"
+            - button "+" [ref=e53] [cursor=pointer]
+        - generic [ref=e54]:
+          - 'img "Sticker #4" [ref=e55]'
+          - generic [ref=e56]: "#4"
+          - generic [ref=e57]: "Sticker #4"
+          - generic [ref=e58]: Common
+          - generic [ref=e59]:
+            - generic [ref=e60]: "Owned:"
+            - button "−" [disabled] [ref=e61]
+            - generic [ref=e62]: "0"
+            - button "+" [ref=e63] [cursor=pointer]
+        - generic [ref=e64]:
+          - 'img "Sticker #5" [ref=e65]'
+          - generic [ref=e66]: "#5"
+          - generic [ref=e67]: "Sticker #5"
+          - generic [ref=e68]: Common
+          - generic [ref=e69]:
+            - generic [ref=e70]: "Owned:"
+            - button "−" [disabled] [ref=e71]
+            - generic [ref=e72]: "0"
+            - button "+" [ref=e73] [cursor=pointer]
+        - generic [ref=e74]:
+          - 'img "Sticker #6" [ref=e75]'
+          - generic [ref=e76]: "#6"
+          - generic [ref=e77]: "Sticker #6"
+          - generic [ref=e78]: Common
+          - generic [ref=e79]:
+            - generic [ref=e80]: "Owned:"
+            - button "−" [disabled] [ref=e81]
+            - generic [ref=e82]: "0"
+            - button "+" [ref=e83] [cursor=pointer]
+        - generic [ref=e84]:
+          - 'img "Sticker #7" [ref=e85]'
+          - generic [ref=e86]: "#7"
+          - generic [ref=e87]: "Sticker #7"
+          - generic [ref=e88]: Common
+          - generic [ref=e89]:
+            - generic [ref=e90]: "Owned:"
+            - button "−" [disabled] [ref=e91]
+            - generic [ref=e92]: "0"
+            - button "+" [ref=e93] [cursor=pointer]
+        - generic [ref=e94]:
+          - 'img "Sticker #8" [ref=e95]'
+          - generic [ref=e96]: "#8"
+          - generic [ref=e97]: "Sticker #8"
+          - generic [ref=e98]: Common
+          - generic [ref=e99]:
+            - generic [ref=e100]: "Owned:"
+            - button "−" [disabled] [ref=e101]
+            - generic [ref=e102]: "0"
+            - button "+" [ref=e103] [cursor=pointer]
+        - generic [ref=e104]:
+          - 'img "Sticker #9" [ref=e105]'
+          - generic [ref=e106]: "#9"
+          - generic [ref=e107]: "Sticker #9"
+          - generic [ref=e108]: Common
+          - generic [ref=e109]:
+            - generic [ref=e110]: "Owned:"
+            - button "−" [disabled] [ref=e111]
+            - generic [ref=e112]: "0"
+            - button "+" [ref=e113] [cursor=pointer]
+        - generic [ref=e114]:
+          - 'img "Sticker #10" [ref=e115]'
+          - generic [ref=e116]: "#10"
+          - generic [ref=e117]: "Sticker #10"
+          - generic [ref=e118]: Common
+          - generic [ref=e119]:
+            - generic [ref=e120]: "Owned:"
+            - button "−" [disabled] [ref=e121]
+            - generic [ref=e122]: "0"
+            - button "+" [ref=e123] [cursor=pointer]
+        - generic [ref=e124]:
+          - 'img "Sticker #11" [ref=e125]'
+          - generic [ref=e126]: "#11"
+          - generic [ref=e127]: "Sticker #11"
+          - generic [ref=e128]: Common
+          - generic [ref=e129]:
+            - generic [ref=e130]: "Owned:"
+            - button "−" [disabled] [ref=e131]
+            - generic [ref=e132]: "0"
+            - button "+" [ref=e133] [cursor=pointer]
+        - generic [ref=e134]:
+          - 'img "Sticker #12" [ref=e135]'
+          - generic [ref=e136]: "#12"
+          - generic [ref=e137]: "Sticker #12"
+          - generic [ref=e138]: Common
+          - generic [ref=e139]:
+            - generic [ref=e140]: "Owned:"
+            - button "−" [disabled] [ref=e141]
+            - generic [ref=e142]: "0"
+            - button "+" [ref=e143] [cursor=pointer]
+        - generic [ref=e144]:
+          - 'img "Sticker #13" [ref=e145]'
+          - generic [ref=e146]: "#13"
+          - generic [ref=e147]: "Sticker #13"
+          - generic [ref=e148]: Common
+          - generic [ref=e149]:
+            - generic [ref=e150]: "Owned:"
+            - button "−" [disabled] [ref=e151]
+            - generic [ref=e152]: "0"
+            - button "+" [ref=e153] [cursor=pointer]
+        - generic [ref=e154]:
+          - 'img "Sticker #14" [ref=e155]'
+          - generic [ref=e156]: "#14"
+          - generic [ref=e157]: "Sticker #14"
+          - generic [ref=e158]: Common
+          - generic [ref=e159]:
+            - generic [ref=e160]: "Owned:"
+            - button "−" [disabled] [ref=e161]
+            - generic [ref=e162]: "0"
+            - button "+" [ref=e163] [cursor=pointer]
+        - generic [ref=e164]:
+          - 'img "Sticker #15" [ref=e165]'
+          - generic [ref=e166]: "#15"
+          - generic [ref=e167]: "Sticker #15"
+          - generic [ref=e168]: Common
+          - generic [ref=e169]:
+            - generic [ref=e170]: "Owned:"
+            - button "−" [disabled] [ref=e171]
+            - generic [ref=e172]: "0"
+            - button "+" [ref=e173] [cursor=pointer]
+        - generic [ref=e174]:
+          - 'img "Sticker #16" [ref=e175]'
+          - generic [ref=e176]: "#16"
+          - generic [ref=e177]: "Sticker #16"
+          - generic [ref=e178]: Common
+          - generic [ref=e179]:
+            - generic [ref=e180]: "Owned:"
+            - button "−" [disabled] [ref=e181]
+            - generic [ref=e182]: "0"
+            - button "+" [ref=e183] [cursor=pointer]
+        - generic [ref=e184]:
+          - 'img "Sticker #17" [ref=e185]'
+          - generic [ref=e186]: "#17"
+          - generic [ref=e187]: "Sticker #17"
+          - generic [ref=e188]: Common
+          - generic [ref=e189]:
+            - generic [ref=e190]: "Owned:"
+            - button "−" [disabled] [ref=e191]
+            - generic [ref=e192]: "0"
+            - button "+" [ref=e193] [cursor=pointer]
+        - generic [ref=e194]:
+          - 'img "Sticker #18" [ref=e195]'
+          - generic [ref=e196]: "#18"
+          - generic [ref=e197]: "Sticker #18"
+          - generic [ref=e198]: Common
+          - generic [ref=e199]:
+            - generic [ref=e200]: "Owned:"
+            - button "−" [disabled] [ref=e201]
+            - generic [ref=e202]: "0"
+            - button "+" [ref=e203] [cursor=pointer]
+        - generic [ref=e204]:
+          - 'img "Sticker #19" [ref=e205]'
+          - generic [ref=e206]: "#19"
+          - generic [ref=e207]: "Sticker #19"
+          - generic [ref=e208]: Common
+          - generic [ref=e209]:
+            - generic [ref=e210]: "Owned:"
+            - button "−" [disabled] [ref=e211]
+            - generic [ref=e212]: "0"
+            - button "+" [ref=e213] [cursor=pointer]
+        - generic [ref=e214]:
+          - 'img "Sticker #20" [ref=e215]'
+          - generic [ref=e216]: "#20"
+          - generic [ref=e217]: "Sticker #20"
+          - generic [ref=e218]: Common
+          - generic [ref=e219]:
+            - generic [ref=e220]: "Owned:"
+            - button "−" [disabled] [ref=e221]
+            - generic [ref=e222]: "0"
+            - button "+" [ref=e223] [cursor=pointer]
+        - generic [ref=e224]:
+          - 'img "Sticker #21" [ref=e225]'
+          - generic [ref=e226]: "#21"
+          - generic [ref=e227]: "Sticker #21"
+          - generic [ref=e228]: Common
+          - generic [ref=e229]:
+            - generic [ref=e230]: "Owned:"
+            - button "−" [disabled] [ref=e231]
+            - generic [ref=e232]: "0"
+            - button "+" [ref=e233] [cursor=pointer]
+        - generic [ref=e234]:
+          - 'img "Sticker #22" [ref=e235]'
+          - generic [ref=e236]: "#22"
+          - generic [ref=e237]: "Sticker #22"
+          - generic [ref=e238]: Common
+          - generic [ref=e239]:
+            - generic [ref=e240]: "Owned:"
+            - button "−" [disabled] [ref=e241]
+            - generic [ref=e242]: "0"
+            - button "+" [ref=e243] [cursor=pointer]
+        - generic [ref=e244]:
+          - 'img "Sticker #23" [ref=e245]'
+          - generic [ref=e246]: "#23"
+          - generic [ref=e247]: "Sticker #23"
+          - generic [ref=e248]: Common
+          - generic [ref=e249]:
+            - generic [ref=e250]: "Owned:"
+            - button "−" [disabled] [ref=e251]
+            - generic [ref=e252]: "0"
+            - button "+" [ref=e253] [cursor=pointer]
+        - generic [ref=e254]:
+          - 'img "Sticker #24" [ref=e255]'
+          - generic [ref=e256]: "#24"
+          - generic [ref=e257]: "Sticker #24"
+          - generic [ref=e258]: Common
+          - generic [ref=e259]:
+            - generic [ref=e260]: "Owned:"
+            - button "−" [disabled] [ref=e261]
+            - generic [ref=e262]: "0"
+            - button "+" [ref=e263] [cursor=pointer]
+        - generic [ref=e264]:
+          - 'img "Sticker #25" [ref=e265]'
+          - generic [ref=e266]: "#25"
+          - generic [ref=e267]: "Sticker #25"
+          - generic [ref=e268]: Common
+          - generic [ref=e269]:
+            - generic [ref=e270]: "Owned:"
+            - button "−" [disabled] [ref=e271]
+            - generic [ref=e272]: "0"
+            - button "+" [ref=e273] [cursor=pointer]
+        - generic [ref=e274]:
+          - 'img "Sticker #26" [ref=e275]'
+          - generic [ref=e276]: "#26"
+          - generic [ref=e277]: "Sticker #26"
+          - generic [ref=e278]: Common
+          - generic [ref=e279]:
+            - generic [ref=e280]: "Owned:"
+            - button "−" [disabled] [ref=e281]
+            - generic [ref=e282]: "0"
+            - button "+" [ref=e283] [cursor=pointer]
+        - generic [ref=e284]:
+          - 'img "Sticker #27" [ref=e285]'
+          - generic [ref=e286]: "#27"
+          - generic [ref=e287]: "Sticker #27"
+          - generic [ref=e288]: Common
+          - generic [ref=e289]:
+            - generic [ref=e290]: "Owned:"
+            - button "−" [disabled] [ref=e291]
+            - generic [ref=e292]: "0"
+            - button "+" [ref=e293] [cursor=pointer]
+        - generic [ref=e294]:
+          - 'img "Sticker #28" [ref=e295]'
+          - generic [ref=e296]: "#28"
+          - generic [ref=e297]: "Sticker #28"
+          - generic [ref=e298]: Common
+          - generic [ref=e299]:
+            - generic [ref=e300]: "Owned:"
+            - button "−" [disabled] [ref=e301]
+            - generic [ref=e302]: "0"
+            - button "+" [ref=e303] [cursor=pointer]
+        - generic [ref=e304]:
+          - 'img "Sticker #29" [ref=e305]'
+          - generic [ref=e306]: "#29"
+          - generic [ref=e307]: "Sticker #29"
+          - generic [ref=e308]: Common
+          - generic [ref=e309]:
+            - generic [ref=e310]: "Owned:"
+            - button "−" [disabled] [ref=e311]
+            - generic [ref=e312]: "0"
+            - button "+" [ref=e313] [cursor=pointer]
+        - generic [ref=e314]:
+          - 'img "Sticker #30" [ref=e315]'
+          - generic [ref=e316]: "#30"
+          - generic [ref=e317]: "Sticker #30"
+          - generic [ref=e318]: Common
+          - generic [ref=e319]:
+            - generic [ref=e320]: "Owned:"
+            - button "−" [disabled] [ref=e321]
+            - generic [ref=e322]: "0"
+            - button "+" [ref=e323] [cursor=pointer]
+        - generic [ref=e324]:
+          - 'img "Sticker #31" [ref=e325]'
+          - generic [ref=e326]: "#31"
+          - generic [ref=e327]: "Sticker #31"
+          - generic [ref=e328]: Common
+          - generic [ref=e329]:
+            - generic [ref=e330]: "Owned:"
+            - button "−" [disabled] [ref=e331]
+            - generic [ref=e332]: "0"
+            - button "+" [ref=e333] [cursor=pointer]
+        - generic [ref=e334]:
+          - 'img "Sticker #32" [ref=e335]'
+          - generic [ref=e336]: "#32"
+          - generic [ref=e337]: "Sticker #32"
+          - generic [ref=e338]: Common
+          - generic [ref=e339]:
+            - generic [ref=e340]: "Owned:"
+            - button "−" [disabled] [ref=e341]
+            - generic [ref=e342]: "0"
+            - button "+" [ref=e343] [cursor=pointer]
+        - generic [ref=e344]:
+          - 'img "Sticker #33" [ref=e345]'
+          - generic [ref=e346]: "#33"
+          - generic [ref=e347]: "Sticker #33"
+          - generic [ref=e348]: Common
+          - generic [ref=e349]:
+            - generic [ref=e350]: "Owned:"
+            - button "−" [disabled] [ref=e351]
+            - generic [ref=e352]: "0"
+            - button "+" [ref=e353] [cursor=pointer]
+        - generic [ref=e354]:
+          - 'img "Sticker #34" [ref=e355]'
+          - generic [ref=e356]: "#34"
+          - generic [ref=e357]: "Sticker #34"
+          - generic [ref=e358]: Common
+          - generic [ref=e359]:
+            - generic [ref=e360]: "Owned:"
+            - button "−" [disabled] [ref=e361]
+            - generic [ref=e362]: "0"
+            - button "+" [ref=e363] [cursor=pointer]
+        - generic [ref=e364]:
+          - 'img "Sticker #35" [ref=e365]'
+          - generic [ref=e366]: "#35"
+          - generic [ref=e367]: "Sticker #35"
+          - generic [ref=e368]: Common
+          - generic [ref=e369]:
+            - generic [ref=e370]: "Owned:"
+            - button "−" [disabled] [ref=e371]
+            - generic [ref=e372]: "0"
+            - button "+" [ref=e373] [cursor=pointer]
+        - generic [ref=e374]:
+          - 'img "Sticker #36" [ref=e375]'
+          - generic [ref=e376]: "#36"
+          - generic [ref=e377]: "Sticker #36"
+          - generic [ref=e378]: Common
+          - generic [ref=e379]:
+            - generic [ref=e380]: "Owned:"
+            - button "−" [disabled] [ref=e381]
+            - generic [ref=e382]: "0"
+            - button "+" [ref=e383] [cursor=pointer]
+        - generic [ref=e384]:
+          - 'img "Sticker #37" [ref=e385]'
+          - generic [ref=e386]: "#37"
+          - generic [ref=e387]: "Sticker #37"
+          - generic [ref=e388]: Common
+          - generic [ref=e389]:
+            - generic [ref=e390]: "Owned:"
+            - button "−" [disabled] [ref=e391]
+            - generic [ref=e392]: "0"
+            - button "+" [ref=e393] [cursor=pointer]
+        - generic [ref=e394]:
+          - 'img "Sticker #38" [ref=e395]'
+          - generic [ref=e396]: "#38"
+          - generic [ref=e397]: "Sticker #38"
+          - generic [ref=e398]: Common
+          - generic [ref=e399]:
+            - generic [ref=e400]: "Owned:"
+            - button "−" [disabled] [ref=e401]
+            - generic [ref=e402]: "0"
+            - button "+" [ref=e403] [cursor=pointer]
+        - generic [ref=e404]:
+          - 'img "Sticker #39" [ref=e405]'
+          - generic [ref=e406]: "#39"
+          - generic [ref=e407]: "Sticker #39"
+          - generic [ref=e408]: Common
+          - generic [ref=e409]:
+            - generic [ref=e410]: "Owned:"
+            - button "−" [disabled] [ref=e411]
+            - generic [ref=e412]: "0"
+            - button "+" [ref=e413] [cursor=pointer]
+        - generic [ref=e414]:
+          - 'img "Sticker #40" [ref=e415]'
+          - generic [ref=e416]: "#40"
+          - generic [ref=e417]: "Sticker #40"
+          - generic [ref=e418]: Common
+          - generic [ref=e419]:
+            - generic [ref=e420]: "Owned:"
+            - button "−" [disabled] [ref=e421]
+            - generic [ref=e422]: "0"
+            - button "+" [ref=e423] [cursor=pointer]
+        - generic [ref=e424]:
+          - 'img "Sticker #41" [ref=e425]'
+          - generic [ref=e426]: "#41"
+          - generic [ref=e427]: "Sticker #41"
+          - generic [ref=e428]: Common
+          - generic [ref=e429]:
+            - generic [ref=e430]: "Owned:"
+            - button "−" [disabled] [ref=e431]
+            - generic [ref=e432]: "0"
+            - button "+" [ref=e433] [cursor=pointer]
+        - generic [ref=e434]:
+          - 'img "Sticker #42" [ref=e435]'
+          - generic [ref=e436]: "#42"
+          - generic [ref=e437]: "Sticker #42"
+          - generic [ref=e438]: Common
+          - generic [ref=e439]:
+            - generic [ref=e440]: "Owned:"
+            - button "−" [disabled] [ref=e441]
+            - generic [ref=e442]: "0"
+            - button "+" [ref=e443] [cursor=pointer]
+        - generic [ref=e444]:
+          - 'img "Sticker #43" [ref=e445]'
+          - generic [ref=e446]: "#43"
+          - generic [ref=e447]: "Sticker #43"
+          - generic [ref=e448]: Common
+          - generic [ref=e449]:
+            - generic [ref=e450]: "Owned:"
+            - button "−" [disabled] [ref=e451]
+            - generic [ref=e452]: "0"
+            - button "+" [ref=e453] [cursor=pointer]
+        - generic [ref=e454]:
+          - 'img "Sticker #44" [ref=e455]'
+          - generic [ref=e456]: "#44"
+          - generic [ref=e457]: "Sticker #44"
+          - generic [ref=e458]: Common
+          - generic [ref=e459]:
+            - generic [ref=e460]: "Owned:"
+            - button "−" [disabled] [ref=e461]
+            - generic [ref=e462]: "0"
+            - button "+" [ref=e463] [cursor=pointer]
+        - generic [ref=e464]:
+          - 'img "Sticker #45" [ref=e465]'
+          - generic [ref=e466]: "#45"
+          - generic [ref=e467]: "Sticker #45"
+          - generic [ref=e468]: Common
+          - generic [ref=e469]:
+            - generic [ref=e470]: "Owned:"
+            - button "−" [disabled] [ref=e471]
+            - generic [ref=e472]: "0"
+            - button "+" [ref=e473] [cursor=pointer]
+        - generic [ref=e474]:
+          - 'img "Sticker #46" [ref=e475]'
+          - generic [ref=e476]: "#46"
+          - generic [ref=e477]: "Sticker #46"
+          - generic [ref=e478]: Common
+          - generic [ref=e479]:
+            - generic [ref=e480]: "Owned:"
+            - button "−" [disabled] [ref=e481]
+            - generic [ref=e482]: "0"
+            - button "+" [ref=e483] [cursor=pointer]
+        - generic [ref=e484]:
+          - 'img "Sticker #47" [ref=e485]'
+          - generic [ref=e486]: "#47"
+          - generic [ref=e487]: "Sticker #47"
+          - generic [ref=e488]: Common
+          - generic [ref=e489]:
+            - generic [ref=e490]: "Owned:"
+            - button "−" [disabled] [ref=e491]
+            - generic [ref=e492]: "0"
+            - button "+" [ref=e493] [cursor=pointer]
+        - generic [ref=e494]:
+          - 'img "Sticker #48" [ref=e495]'
+          - generic [ref=e496]: "#48"
+          - generic [ref=e497]: "Sticker #48"
+          - generic [ref=e498]: Common
+          - generic [ref=e499]:
+            - generic [ref=e500]: "Owned:"
+            - button "−" [disabled] [ref=e501]
+            - generic [ref=e502]: "0"
+            - button "+" [ref=e503] [cursor=pointer]
+        - generic [ref=e504]:
+          - 'img "Sticker #49" [ref=e505]'
+          - generic [ref=e506]: "#49"
+          - generic [ref=e507]: "Sticker #49"
+          - generic [ref=e508]: Common
+          - generic [ref=e509]:
+            - generic [ref=e510]: "Owned:"
+            - button "−" [disabled] [ref=e511]
+            - generic [ref=e512]: "0"
+            - button "+" [ref=e513] [cursor=pointer]
+        - generic [ref=e514]:
+          - 'img "Sticker #50" [ref=e515]'
+          - generic [ref=e516]: "#50"
+          - generic [ref=e517]: "Sticker #50"
+          - generic [ref=e518]: Common
+          - generic [ref=e519]:
+            - generic [ref=e520]: "Owned:"
+            - button "−" [disabled] [ref=e521]
+            - generic [ref=e522]: "0"
+            - button "+" [ref=e523] [cursor=pointer]
+        - generic [ref=e524]:
+          - 'img "Sticker #51" [ref=e525]'
+          - generic [ref=e526]: "#51"
+          - generic [ref=e527]: "Sticker #51"
+          - generic [ref=e528]: Common
+          - generic [ref=e529]:
+            - generic [ref=e530]: "Owned:"
+            - button "−" [disabled] [ref=e531]
+            - generic [ref=e532]: "0"
+            - button "+" [ref=e533] [cursor=pointer]
+        - generic [ref=e534]:
+          - 'img "Sticker #52" [ref=e535]'
+          - generic [ref=e536]: "#52"
+          - generic [ref=e537]: "Sticker #52"
+          - generic [ref=e538]: Common
+          - generic [ref=e539]:
+            - generic [ref=e540]: "Owned:"
+            - button "−" [disabled] [ref=e541]
+            - generic [ref=e542]: "0"
+            - button "+" [ref=e543] [cursor=pointer]
+        - generic [ref=e544]:
+          - 'img "Sticker #53" [ref=e545]'
+          - generic [ref=e546]: "#53"
+          - generic [ref=e547]: "Sticker #53"
+          - generic [ref=e548]: Common
+          - generic [ref=e549]:
+            - generic [ref=e550]: "Owned:"
+            - button "−" [disabled] [ref=e551]
+            - generic [ref=e552]: "0"
+            - button "+" [ref=e553] [cursor=pointer]
+        - generic [ref=e554]:
+          - 'img "Sticker #54" [ref=e555]'
+          - generic [ref=e556]: "#54"
+          - generic [ref=e557]: "Sticker #54"
+          - generic [ref=e558]: Common
+          - generic [ref=e559]:
+            - generic [ref=e560]: "Owned:"
+            - button "−" [disabled] [ref=e561]
+            - generic [ref=e562]: "0"
+            - button "+" [ref=e563] [cursor=pointer]
+        - generic [ref=e564]:
+          - 'img "Sticker #55" [ref=e565]'
+          - generic [ref=e566]: "#55"
+          - generic [ref=e567]: "Sticker #55"
+          - generic [ref=e568]: Common
+          - generic [ref=e569]:
+            - generic [ref=e570]: "Owned:"
+            - button "−" [disabled] [ref=e571]
+            - generic [ref=e572]: "0"
+            - button "+" [ref=e573] [cursor=pointer]
+        - generic [ref=e574]:
+          - 'img "Sticker #56" [ref=e575]'
+          - generic [ref=e576]: "#56"
+          - generic [ref=e577]: "Sticker #56"
+          - generic [ref=e578]: Common
+          - generic [ref=e579]:
+            - generic [ref=e580]: "Owned:"
+            - button "−" [disabled] [ref=e581]
+            - generic [ref=e582]: "0"
+            - button "+" [ref=e583] [cursor=pointer]
+        - generic [ref=e584]:
+          - 'img "Sticker #57" [ref=e585]'
+          - generic [ref=e586]: "#57"
+          - generic [ref=e587]: "Sticker #57"
+          - generic [ref=e588]: Common
+          - generic [ref=e589]:
+            - generic [ref=e590]: "Owned:"
+            - button "−" [disabled] [ref=e591]
+            - generic [ref=e592]: "0"
+            - button "+" [ref=e593] [cursor=pointer]
+        - generic [ref=e594]:
+          - 'img "Sticker #58" [ref=e595]'
+          - generic [ref=e596]: "#58"
+          - generic [ref=e597]: "Sticker #58"
+          - generic [ref=e598]: Common
+          - generic [ref=e599]:
+            - generic [ref=e600]: "Owned:"
+            - button "−" [disabled] [ref=e601]
+            - generic [ref=e602]: "0"
+            - button "+" [ref=e603] [cursor=pointer]
+        - generic [ref=e604]:
+          - 'img "Sticker #59" [ref=e605]'
+          - generic [ref=e606]: "#59"
+          - generic [ref=e607]: "Sticker #59"
+          - generic [ref=e608]: Common
+          - generic [ref=e609]:
+            - generic [ref=e610]: "Owned:"
+            - button "−" [disabled] [ref=e611]
+            - generic [ref=e612]: "0"
+            - button "+" [ref=e613] [cursor=pointer]
+        - generic [ref=e614]:
+          - 'img "Sticker #60" [ref=e615]'
+          - generic [ref=e616]: "#60"
+          - generic [ref=e617]: "Sticker #60"
+          - generic [ref=e618]: Common
+          - generic [ref=e619]:
+            - generic [ref=e620]: "Owned:"
+            - button "−" [disabled] [ref=e621]
+            - generic [ref=e622]: "0"
+            - button "+" [ref=e623] [cursor=pointer]
+        - generic [ref=e624]:
+          - 'img "Sticker #61" [ref=e625]'
+          - generic [ref=e626]: "#61"
+          - generic [ref=e627]: "Sticker #61"
+          - generic [ref=e628]: Common
+          - generic [ref=e629]:
+            - generic [ref=e630]: "Owned:"
+            - button "−" [disabled] [ref=e631]
+            - generic [ref=e632]: "0"
+            - button "+" [ref=e633] [cursor=pointer]
+        - generic [ref=e634]:
+          - 'img "Sticker #62" [ref=e635]'
+          - generic [ref=e636]: "#62"
+          - generic [ref=e637]: "Sticker #62"
+          - generic [ref=e638]: Common
+          - generic [ref=e639]:
+            - generic [ref=e640]: "Owned:"
+            - button "−" [disabled] [ref=e641]
+            - generic [ref=e642]: "0"
+            - button "+" [ref=e643] [cursor=pointer]
+        - generic [ref=e644]:
+          - 'img "Sticker #63" [ref=e645]'
+          - generic [ref=e646]: "#63"
+          - generic [ref=e647]: "Sticker #63"
+          - generic [ref=e648]: Common
+          - generic [ref=e649]:
+            - generic [ref=e650]: "Owned:"
+            - button "−" [disabled] [ref=e651]
+            - generic [ref=e652]: "0"
+            - button "+" [ref=e653] [cursor=pointer]
+        - generic [ref=e654]:
+          - 'img "Sticker #64" [ref=e655]'
+          - generic [ref=e656]: "#64"
+          - generic [ref=e657]: "Sticker #64"
+          - generic [ref=e658]: Common
+          - generic [ref=e659]:
+            - generic [ref=e660]: "Owned:"
+            - button "−" [disabled] [ref=e661]
+            - generic [ref=e662]: "0"
+            - button "+" [ref=e663] [cursor=pointer]
+        - generic [ref=e664]:
+          - 'img "Sticker #65" [ref=e665]'
+          - generic [ref=e666]: "#65"
+          - generic [ref=e667]: "Sticker #65"
+          - generic [ref=e668]: Common
+          - generic [ref=e669]:
+            - generic [ref=e670]: "Owned:"
+            - button "−" [disabled] [ref=e671]
+            - generic [ref=e672]: "0"
+            - button "+" [ref=e673] [cursor=pointer]
+        - generic [ref=e674]:
+          - 'img "Sticker #66" [ref=e675]'
+          - generic [ref=e676]: "#66"
+          - generic [ref=e677]: "Sticker #66"
+          - generic [ref=e678]: Common
+          - generic [ref=e679]:
+            - generic [ref=e680]: "Owned:"
+            - button "−" [disabled] [ref=e681]
+            - generic [ref=e682]: "0"
+            - button "+" [ref=e683] [cursor=pointer]
+        - generic [ref=e684]:
+          - 'img "Sticker #67" [ref=e685]'
+          - generic [ref=e686]: "#67"
+          - generic [ref=e687]: "Sticker #67"
+          - generic [ref=e688]: Common
+          - generic [ref=e689]:
+            - generic [ref=e690]: "Owned:"
+            - button "−" [disabled] [ref=e691]
+            - generic [ref=e692]: "0"
+            - button "+" [ref=e693] [cursor=pointer]
+        - generic [ref=e694]:
+          - 'img "Sticker #68" [ref=e695]'
+          - generic [ref=e696]: "#68"
+          - generic [ref=e697]: "Sticker #68"
+          - generic [ref=e698]: Common
+          - generic [ref=e699]:
+            - generic [ref=e700]: "Owned:"
+            - button "−" [disabled] [ref=e701]
+            - generic [ref=e702]: "0"
+            - button "+" [ref=e703] [cursor=pointer]
+        - generic [ref=e704]:
+          - 'img "Sticker #69" [ref=e705]'
+          - generic [ref=e706]: "#69"
+          - generic [ref=e707]: "Sticker #69"
+          - generic [ref=e708]: Common
+          - generic [ref=e709]:
+            - generic [ref=e710]: "Owned:"
+            - button "−" [disabled] [ref=e711]
+            - generic [ref=e712]: "0"
+            - button "+" [ref=e713] [cursor=pointer]
+        - generic [ref=e714]:
+          - 'img "Sticker #70" [ref=e715]'
+          - generic [ref=e716]: "#70"
+          - generic [ref=e717]: "Sticker #70"
+          - generic [ref=e718]: Common
+          - generic [ref=e719]:
+            - generic [ref=e720]: "Owned:"
+            - button "−" [disabled] [ref=e721]
+            - generic [ref=e722]: "0"
+            - button "+" [ref=e723] [cursor=pointer]
+        - generic [ref=e724]:
+          - 'img "Sticker #71" [ref=e725]'
+          - generic [ref=e726]: "#71"
+          - generic [ref=e727]: "Sticker #71"
+          - generic [ref=e728]: Common
+          - generic [ref=e729]:
+            - generic [ref=e730]: "Owned:"
+            - button "−" [disabled] [ref=e731]
+            - generic [ref=e732]: "0"
+            - button "+" [ref=e733] [cursor=pointer]
+        - generic [ref=e734]:
+          - 'img "Sticker #72" [ref=e735]'
+          - generic [ref=e736]: "#72"
+          - generic [ref=e737]: "Sticker #72"
+          - generic [ref=e738]: Common
+          - generic [ref=e739]:
+            - generic [ref=e740]: "Owned:"
+            - button "−" [disabled] [ref=e741]
+            - generic [ref=e742]: "0"
+            - button "+" [ref=e743] [cursor=pointer]
+        - generic [ref=e744]:
+          - 'img "Sticker #73" [ref=e745]'
+          - generic [ref=e746]: "#73"
+          - generic [ref=e747]: "Sticker #73"
+          - generic [ref=e748]: Common
+          - generic [ref=e749]:
+            - generic [ref=e750]: "Owned:"
+            - button "−" [disabled] [ref=e751]
+            - generic [ref=e752]: "0"
+            - button "+" [ref=e753] [cursor=pointer]
+        - generic [ref=e754]:
+          - 'img "Sticker #74" [ref=e755]'
+          - generic [ref=e756]: "#74"
+          - generic [ref=e757]: "Sticker #74"
+          - generic [ref=e758]: Common
+          - generic [ref=e759]:
+            - generic [ref=e760]: "Owned:"
+            - button "−" [disabled] [ref=e761]
+            - generic [ref=e762]: "0"
+            - button "+" [ref=e763] [cursor=pointer]
+        - generic [ref=e764]:
+          - 'img "Sticker #75" [ref=e765]'
+          - generic [ref=e766]: "#75"
+          - generic [ref=e767]: "Sticker #75"
+          - generic [ref=e768]: Common
+          - generic [ref=e769]:
+            - generic [ref=e770]: "Owned:"
+            - button "−" [disabled] [ref=e771]
+            - generic [ref=e772]: "0"
+            - button "+" [ref=e773] [cursor=pointer]
+        - generic [ref=e774]:
+          - 'img "Sticker #76" [ref=e775]'
+          - generic [ref=e776]: "#76"
+          - generic [ref=e777]: "Sticker #76"
+          - generic [ref=e778]: Common
+          - generic [ref=e779]:
+            - generic [ref=e780]: "Owned:"
+            - button "−" [disabled] [ref=e781]
+            - generic [ref=e782]: "0"
+            - button "+" [ref=e783] [cursor=pointer]
+        - generic [ref=e784]:
+          - 'img "Sticker #77" [ref=e785]'
+          - generic [ref=e786]: "#77"
+          - generic [ref=e787]: "Sticker #77"
+          - generic [ref=e788]: Common
+          - generic [ref=e789]:
+            - generic [ref=e790]: "Owned:"
+            - button "−" [disabled] [ref=e791]
+            - generic [ref=e792]: "0"
+            - button "+" [ref=e793] [cursor=pointer]
+        - generic [ref=e794]:
+          - 'img "Sticker #78" [ref=e795]'
+          - generic [ref=e796]: "#78"
+          - generic [ref=e797]: "Sticker #78"
+          - generic [ref=e798]: Common
+          - generic [ref=e799]:
+            - generic [ref=e800]: "Owned:"
+            - button "−" [disabled] [ref=e801]
+            - generic [ref=e802]: "0"
+            - button "+" [ref=e803] [cursor=pointer]
+        - generic [ref=e804]:
+          - 'img "Sticker #79" [ref=e805]'
+          - generic [ref=e806]: "#79"
+          - generic [ref=e807]: "Sticker #79"
+          - generic [ref=e808]: Common
+          - generic [ref=e809]:
+            - generic [ref=e810]: "Owned:"
+            - button "−" [disabled] [ref=e811]
+            - generic [ref=e812]: "0"
+            - button "+" [ref=e813] [cursor=pointer]
+        - generic [ref=e814]:
+          - 'img "Sticker #80" [ref=e815]'
+          - generic [ref=e816]: "#80"
+          - generic [ref=e817]: "Sticker #80"
+          - generic [ref=e818]: Common
+          - generic [ref=e819]:
+            - generic [ref=e820]: "Owned:"
+            - button "−" [disabled] [ref=e821]
+            - generic [ref=e822]: "0"
+            - button "+" [ref=e823] [cursor=pointer]
+        - generic [ref=e824]:
+          - 'img "Sticker #81" [ref=e825]'
+          - generic [ref=e826]: "#81"
+          - generic [ref=e827]: "Sticker #81"
+          - generic [ref=e828]: Common
+          - generic [ref=e829]:
+            - generic [ref=e830]: "Owned:"
+            - button "−" [disabled] [ref=e831]
+            - generic [ref=e832]: "0"
+            - button "+" [ref=e833] [cursor=pointer]
+        - generic [ref=e834]:
+          - 'img "Sticker #82" [ref=e835]'
+          - generic [ref=e836]: "#82"
+          - generic [ref=e837]: "Sticker #82"
+          - generic [ref=e838]: Common
+          - generic [ref=e839]:
+            - generic [ref=e840]: "Owned:"
+            - button "−" [disabled] [ref=e841]
+            - generic [ref=e842]: "0"
+            - button "+" [ref=e843] [cursor=pointer]
+        - generic [ref=e844]:
+          - 'img "Sticker #83" [ref=e845]'
+          - generic [ref=e846]: "#83"
+          - generic [ref=e847]: "Sticker #83"
+          - generic [ref=e848]: Common
+          - generic [ref=e849]:
+            - generic [ref=e850]: "Owned:"
+            - button "−" [disabled] [ref=e851]
+            - generic [ref=e852]: "0"
+            - button "+" [ref=e853] [cursor=pointer]
+        - generic [ref=e854]:
+          - 'img "Sticker #84" [ref=e855]'
+          - generic [ref=e856]: "#84"
+          - generic [ref=e857]: "Sticker #84"
+          - generic [ref=e858]: Common
+          - generic [ref=e859]:
+            - generic [ref=e860]: "Owned:"
+            - button "−" [disabled] [ref=e861]
+            - generic [ref=e862]: "0"
+            - button "+" [ref=e863] [cursor=pointer]
+        - generic [ref=e864]:
+          - 'img "Sticker #85" [ref=e865]'
+          - generic [ref=e866]: "#85"
+          - generic [ref=e867]: "Sticker #85"
+          - generic [ref=e868]: Common
+          - generic [ref=e869]:
+            - generic [ref=e870]: "Owned:"
+            - button "−" [disabled] [ref=e871]
+            - generic [ref=e872]: "0"
+            - button "+" [ref=e873] [cursor=pointer]
+        - generic [ref=e874]:
+          - 'img "Sticker #86" [ref=e875]'
+          - generic [ref=e876]: "#86"
+          - generic [ref=e877]: "Sticker #86"
+          - generic [ref=e878]: Common
+          - generic [ref=e879]:
+            - generic [ref=e880]: "Owned:"
+            - button "−" [disabled] [ref=e881]
+            - generic [ref=e882]: "0"
+            - button "+" [ref=e883] [cursor=pointer]
+        - generic [ref=e884]:
+          - 'img "Sticker #87" [ref=e885]'
+          - generic [ref=e886]: "#87"
+          - generic [ref=e887]: "Sticker #87"
+          - generic [ref=e888]: Common
+          - generic [ref=e889]:
+            - generic [ref=e890]: "Owned:"
+            - button "−" [disabled] [ref=e891]
+            - generic [ref=e892]: "0"
+            - button "+" [ref=e893] [cursor=pointer]
+        - generic [ref=e894]:
+          - 'img "Sticker #88" [ref=e895]'
+          - generic [ref=e896]: "#88"
+          - generic [ref=e897]: "Sticker #88"
+          - generic [ref=e898]: Common
+          - generic [ref=e899]:
+            - generic [ref=e900]: "Owned:"
+            - button "−" [disabled] [ref=e901]
+            - generic [ref=e902]: "0"
+            - button "+" [ref=e903] [cursor=pointer]
+        - generic [ref=e904]:
+          - 'img "Sticker #89" [ref=e905]'
+          - generic [ref=e906]: "#89"
+          - generic [ref=e907]: "Sticker #89"
+          - generic [ref=e908]: Common
+          - generic [ref=e909]:
+            - generic [ref=e910]: "Owned:"
+            - button "−" [disabled] [ref=e911]
+            - generic [ref=e912]: "0"
+            - button "+" [ref=e913] [cursor=pointer]
+        - generic [ref=e914]:
+          - 'img "Sticker #90" [ref=e915]'
+          - generic [ref=e916]: "#90"
+          - generic [ref=e917]: "Sticker #90"
+          - generic [ref=e918]: Common
+          - generic [ref=e919]:
+            - generic [ref=e920]: "Owned:"
+            - button "−" [disabled] [ref=e921]
+            - generic [ref=e922]: "0"
+            - button "+" [ref=e923] [cursor=pointer]
+        - generic [ref=e924]:
+          - 'img "Sticker #91" [ref=e925]'
+          - generic [ref=e926]: "#91"
+          - generic [ref=e927]: "Sticker #91"
+          - generic [ref=e928]: Common
+          - generic [ref=e929]:
+            - generic [ref=e930]: "Owned:"
+            - button "−" [disabled] [ref=e931]
+            - generic [ref=e932]: "0"
+            - button "+" [ref=e933] [cursor=pointer]
+        - generic [ref=e934]:
+          - 'img "Sticker #92" [ref=e935]'
+          - generic [ref=e936]: "#92"
+          - generic [ref=e937]: "Sticker #92"
+          - generic [ref=e938]: Common
+          - generic [ref=e939]:
+            - generic [ref=e940]: "Owned:"
+            - button "−" [disabled] [ref=e941]
+            - generic [ref=e942]: "0"
+            - button "+" [ref=e943] [cursor=pointer]
+        - generic [ref=e944]:
+          - 'img "Sticker #93" [ref=e945]'
+          - generic [ref=e946]: "#93"
+          - generic [ref=e947]: "Sticker #93"
+          - generic [ref=e948]: Common
+          - generic [ref=e949]:
+            - generic [ref=e950]: "Owned:"
+            - button "−" [disabled] [ref=e951]
+            - generic [ref=e952]: "0"
+            - button "+" [ref=e953] [cursor=pointer]
+        - generic [ref=e954]:
+          - 'img "Sticker #94" [ref=e955]'
+          - generic [ref=e956]: "#94"
+          - generic [ref=e957]: "Sticker #94"
+          - generic [ref=e958]: Common
+          - generic [ref=e959]:
+            - generic [ref=e960]: "Owned:"
+            - button "−" [disabled] [ref=e961]
+            - generic [ref=e962]: "0"
+            - button "+" [ref=e963] [cursor=pointer]
+        - generic [ref=e964]:
+          - 'img "Sticker #95" [ref=e965]'
+          - generic [ref=e966]: "#95"
+          - generic [ref=e967]: "Sticker #95"
+          - generic [ref=e968]: Common
+          - generic [ref=e969]:
+            - generic [ref=e970]: "Owned:"
+            - button "−" [disabled] [ref=e971]
+            - generic [ref=e972]: "0"
+            - button "+" [ref=e973] [cursor=pointer]
+        - generic [ref=e974]:
+          - 'img "Sticker #96" [ref=e975]'
+          - generic [ref=e976]: "#96"
+          - generic [ref=e977]: "Sticker #96"
+          - generic [ref=e978]: Common
+          - generic [ref=e979]:
+            - generic [ref=e980]: "Owned:"
+            - button "−" [disabled] [ref=e981]
+            - generic [ref=e982]: "0"
+            - button "+" [ref=e983] [cursor=pointer]
+        - generic [ref=e984]:
+          - 'img "Sticker #97" [ref=e985]'
+          - generic [ref=e986]: "#97"
+          - generic [ref=e987]: "Sticker #97"
+          - generic [ref=e988]: Common
+          - generic [ref=e989]:
+            - generic [ref=e990]: "Owned:"
+            - button "−" [disabled] [ref=e991]
+            - generic [ref=e992]: "0"
+            - button "+" [ref=e993] [cursor=pointer]
+        - generic [ref=e994]:
+          - 'img "Sticker #98" [ref=e995]'
+          - generic [ref=e996]: "#98"
+          - generic [ref=e997]: "Sticker #98"
+          - generic [ref=e998]: Common
+          - generic [ref=e999]:
+            - generic [ref=e1000]: "Owned:"
+            - button "−" [disabled] [ref=e1001]
+            - generic [ref=e1002]: "0"
+            - button "+" [ref=e1003] [cursor=pointer]
+        - generic [ref=e1004]:
+          - 'img "Sticker #99" [ref=e1005]'
+          - generic [ref=e1006]: "#99"
+          - generic [ref=e1007]: "Sticker #99"
+          - generic [ref=e1008]: Common
+          - generic [ref=e1009]:
+            - generic [ref=e1010]: "Owned:"
+            - button "−" [disabled] [ref=e1011]
+            - generic [ref=e1012]: "0"
+            - button "+" [ref=e1013] [cursor=pointer]
+        - generic [ref=e1014]:
+          - 'img "Sticker #100" [ref=e1015]'
+          - generic [ref=e1016]: "#100"
+          - generic [ref=e1017]: "Sticker #100"
+          - generic [ref=e1018]: Common
+          - generic [ref=e1019]:
+            - generic [ref=e1020]: "Owned:"
+            - button "−" [disabled] [ref=e1021]
+            - generic [ref=e1022]: "0"
+            - button "+" [ref=e1023] [cursor=pointer]
+        - generic [ref=e1024]:
+          - 'img "Sticker #101" [ref=e1025]'
+          - generic [ref=e1026]: "#101"
+          - generic [ref=e1027]: "Sticker #101"
+          - generic [ref=e1028]: Common
+          - generic [ref=e1029]:
+            - generic [ref=e1030]: "Owned:"
+            - button "−" [disabled] [ref=e1031]
+            - generic [ref=e1032]: "0"
+            - button "+" [ref=e1033] [cursor=pointer]
+        - generic [ref=e1034]:
+          - 'img "Sticker #102" [ref=e1035]'
+          - generic [ref=e1036]: "#102"
+          - generic [ref=e1037]: "Sticker #102"
+          - generic [ref=e1038]: Common
+          - generic [ref=e1039]:
+            - generic [ref=e1040]: "Owned:"
+            - button "−" [disabled] [ref=e1041]
+            - generic [ref=e1042]: "0"
+            - button "+" [ref=e1043] [cursor=pointer]
+        - generic [ref=e1044]:
+          - 'img "Sticker #103" [ref=e1045]'
+          - generic [ref=e1046]: "#103"
+          - generic [ref=e1047]: "Sticker #103"
+          - generic [ref=e1048]: Common
+          - generic [ref=e1049]:
+            - generic [ref=e1050]: "Owned:"
+            - button "−" [disabled] [ref=e1051]
+            - generic [ref=e1052]: "0"
+            - button "+" [ref=e1053] [cursor=pointer]
+        - generic [ref=e1054]:
+          - 'img "Sticker #104" [ref=e1055]'
+          - generic [ref=e1056]: "#104"
+          - generic [ref=e1057]: "Sticker #104"
+          - generic [ref=e1058]: Common
+          - generic [ref=e1059]:
+            - generic [ref=e1060]: "Owned:"
+            - button "−" [disabled] [ref=e1061]
+            - generic [ref=e1062]: "0"
+            - button "+" [ref=e1063] [cursor=pointer]
+        - generic [ref=e1064]:
+          - 'img "Sticker #105" [ref=e1065]'
+          - generic [ref=e1066]: "#105"
+          - generic [ref=e1067]: "Sticker #105"
+          - generic [ref=e1068]: Common
+          - generic [ref=e1069]:
+            - generic [ref=e1070]: "Owned:"
+            - button "−" [disabled] [ref=e1071]
+            - generic [ref=e1072]: "0"
+            - button "+" [ref=e1073] [cursor=pointer]
+        - generic [ref=e1074]:
+          - 'img "Sticker #106" [ref=e1075]'
+          - generic [ref=e1076]: "#106"
+          - generic [ref=e1077]: "Sticker #106"
+          - generic [ref=e1078]: Common
+          - generic [ref=e1079]:
+            - generic [ref=e1080]: "Owned:"
+            - button "−" [disabled] [ref=e1081]
+            - generic [ref=e1082]: "0"
+            - button "+" [ref=e1083] [cursor=pointer]
+        - generic [ref=e1084]:
+          - 'img "Sticker #107" [ref=e1085]'
+          - generic [ref=e1086]: "#107"
+          - generic [ref=e1087]: "Sticker #107"
+          - generic [ref=e1088]: Common
+          - generic [ref=e1089]:
+            - generic [ref=e1090]: "Owned:"
+            - button "−" [disabled] [ref=e1091]
+            - generic [ref=e1092]: "0"
+            - button "+" [ref=e1093] [cursor=pointer]
+        - generic [ref=e1094]:
+          - 'img "Sticker #108" [ref=e1095]'
+          - generic [ref=e1096]: "#108"
+          - generic [ref=e1097]: "Sticker #108"
+          - generic [ref=e1098]: Common
+          - generic [ref=e1099]:
+            - generic [ref=e1100]: "Owned:"
+            - button "−" [disabled] [ref=e1101]
+            - generic [ref=e1102]: "0"
+            - button "+" [ref=e1103] [cursor=pointer]
+        - generic [ref=e1104]:
+          - 'img "Sticker #109" [ref=e1105]'
+          - generic [ref=e1106]: "#109"
+          - generic [ref=e1107]: "Sticker #109"
+          - generic [ref=e1108]: Common
+          - generic [ref=e1109]:
+            - generic [ref=e1110]: "Owned:"
+            - button "−" [disabled] [ref=e1111]
+            - generic [ref=e1112]: "0"
+            - button "+" [ref=e1113] [cursor=pointer]
+        - generic [ref=e1114]:
+          - 'img "Sticker #110" [ref=e1115]'
+          - generic [ref=e1116]: "#110"
+          - generic [ref=e1117]: "Sticker #110"
+          - generic [ref=e1118]: Common
+          - generic [ref=e1119]:
+            - generic [ref=e1120]: "Owned:"
+            - button "−" [disabled] [ref=e1121]
+            - generic [ref=e1122]: "0"
+            - button "+" [ref=e1123] [cursor=pointer]
+        - generic [ref=e1124]:
+          - 'img "Sticker #111" [ref=e1125]'
+          - generic [ref=e1126]: "#111"
+          - generic [ref=e1127]: "Sticker #111"
+          - generic [ref=e1128]: Common
+          - generic [ref=e1129]:
+            - generic [ref=e1130]: "Owned:"
+            - button "−" [disabled] [ref=e1131]
+            - generic [ref=e1132]: "0"
+            - button "+" [ref=e1133] [cursor=pointer]
+        - generic [ref=e1134]:
+          - 'img "Sticker #112" [ref=e1135]'
+          - generic [ref=e1136]: "#112"
+          - generic [ref=e1137]: "Sticker #112"
+          - generic [ref=e1138]: Common
+          - generic [ref=e1139]:
+            - generic [ref=e1140]: "Owned:"
+            - button "−" [disabled] [ref=e1141]
+            - generic [ref=e1142]: "0"
+            - button "+" [ref=e1143] [cursor=pointer]
+        - generic [ref=e1144]:
+          - 'img "Sticker #113" [ref=e1145]'
+          - generic [ref=e1146]: "#113"
+          - generic [ref=e1147]: "Sticker #113"
+          - generic [ref=e1148]: Common
+          - generic [ref=e1149]:
+            - generic [ref=e1150]: "Owned:"
+            - button "−" [disabled] [ref=e1151]
+            - generic [ref=e1152]: "0"
+            - button "+" [ref=e1153] [cursor=pointer]
+        - generic [ref=e1154]:
+          - 'img "Sticker #114" [ref=e1155]'
+          - generic [ref=e1156]: "#114"
+          - generic [ref=e1157]: "Sticker #114"
+          - generic [ref=e1158]: Common
+          - generic [ref=e1159]:
+            - generic [ref=e1160]: "Owned:"
+            - button "−" [disabled] [ref=e1161]
+            - generic [ref=e1162]: "0"
+            - button "+" [ref=e1163] [cursor=pointer]
+        - generic [ref=e1164]:
+          - 'img "Sticker #115" [ref=e1165]'
+          - generic [ref=e1166]: "#115"
+          - generic [ref=e1167]: "Sticker #115"
+          - generic [ref=e1168]: Common
+          - generic [ref=e1169]:
+            - generic [ref=e1170]: "Owned:"
+            - button "−" [disabled] [ref=e1171]
+            - generic [ref=e1172]: "0"
+            - button "+" [ref=e1173] [cursor=pointer]
+        - generic [ref=e1174]:
+          - 'img "Sticker #116" [ref=e1175]'
+          - generic [ref=e1176]: "#116"
+          - generic [ref=e1177]: "Sticker #116"
+          - generic [ref=e1178]: Common
+          - generic [ref=e1179]:
+            - generic [ref=e1180]: "Owned:"
+            - button "−" [disabled] [ref=e1181]
+            - generic [ref=e1182]: "0"
+            - button "+" [ref=e1183] [cursor=pointer]
+        - generic [ref=e1184]:
+          - 'img "Sticker #117" [ref=e1185]'
+          - generic [ref=e1186]: "#117"
+          - generic [ref=e1187]: "Sticker #117"
+          - generic [ref=e1188]: Common
+          - generic [ref=e1189]:
+            - generic [ref=e1190]: "Owned:"
+            - button "−" [disabled] [ref=e1191]
+            - generic [ref=e1192]: "0"
+            - button "+" [ref=e1193] [cursor=pointer]
+        - generic [ref=e1194]:
+          - 'img "Sticker #118" [ref=e1195]'
+          - generic [ref=e1196]: "#118"
+          - generic [ref=e1197]: "Sticker #118"
+          - generic [ref=e1198]: Common
+          - generic [ref=e1199]:
+            - generic [ref=e1200]: "Owned:"
+            - button "−" [disabled] [ref=e1201]
+            - generic [ref=e1202]: "0"
+            - button "+" [ref=e1203] [cursor=pointer]
+        - generic [ref=e1204]:
+          - 'img "Sticker #119" [ref=e1205]'
+          - generic [ref=e1206]: "#119"
+          - generic [ref=e1207]: "Sticker #119"
+          - generic [ref=e1208]: Common
+          - generic [ref=e1209]:
+            - generic [ref=e1210]: "Owned:"
+            - button "−" [disabled] [ref=e1211]
+            - generic [ref=e1212]: "0"
+            - button "+" [ref=e1213] [cursor=pointer]
+        - generic [ref=e1214]:
+          - 'img "Sticker #120" [ref=e1215]'
+          - generic [ref=e1216]: "#120"
+          - generic [ref=e1217]: "Sticker #120"
+          - generic [ref=e1218]: Common
+          - generic [ref=e1219]:
+            - generic [ref=e1220]: "Owned:"
+            - button "−" [disabled] [ref=e1221]
+            - generic [ref=e1222]: "0"
+            - button "+" [ref=e1223] [cursor=pointer]
+        - generic [ref=e1224]:
+          - 'img "Sticker #121" [ref=e1225]'
+          - generic [ref=e1226]: "#121"
+          - generic [ref=e1227]: "Sticker #121"
+          - generic [ref=e1228]: Uncommon
+          - generic [ref=e1229]:
+            - generic [ref=e1230]: "Owned:"
+            - button "−" [disabled] [ref=e1231]
+            - generic [ref=e1232]: "0"
+            - button "+" [ref=e1233] [cursor=pointer]
+        - generic [ref=e1234]:
+          - 'img "Sticker #122" [ref=e1235]'
+          - generic [ref=e1236]: "#122"
+          - generic [ref=e1237]: "Sticker #122"
+          - generic [ref=e1238]: Uncommon
+          - generic [ref=e1239]:
+            - generic [ref=e1240]: "Owned:"
+            - button "−" [disabled] [ref=e1241]
+            - generic [ref=e1242]: "0"
+            - button "+" [ref=e1243] [cursor=pointer]
+        - generic [ref=e1244]:
+          - 'img "Sticker #123" [ref=e1245]'
+          - generic [ref=e1246]: "#123"
+          - generic [ref=e1247]: "Sticker #123"
+          - generic [ref=e1248]: Uncommon
+          - generic [ref=e1249]:
+            - generic [ref=e1250]: "Owned:"
+            - button "−" [disabled] [ref=e1251]
+            - generic [ref=e1252]: "0"
+            - button "+" [ref=e1253] [cursor=pointer]
+        - generic [ref=e1254]:
+          - 'img "Sticker #124" [ref=e1255]'
+          - generic [ref=e1256]: "#124"
+          - generic [ref=e1257]: "Sticker #124"
+          - generic [ref=e1258]: Uncommon
+          - generic [ref=e1259]:
+            - generic [ref=e1260]: "Owned:"
+            - button "−" [disabled] [ref=e1261]
+            - generic [ref=e1262]: "0"
+            - button "+" [ref=e1263] [cursor=pointer]
+        - generic [ref=e1264]:
+          - 'img "Sticker #125" [ref=e1265]'
+          - generic [ref=e1266]: "#125"
+          - generic [ref=e1267]: "Sticker #125"
+          - generic [ref=e1268]: Uncommon
+          - generic [ref=e1269]:
+            - generic [ref=e1270]: "Owned:"
+            - button "−" [disabled] [ref=e1271]
+            - generic [ref=e1272]: "0"
+            - button "+" [ref=e1273] [cursor=pointer]
+        - generic [ref=e1274]:
+          - 'img "Sticker #126" [ref=e1275]'
+          - generic [ref=e1276]: "#126"
+          - generic [ref=e1277]: "Sticker #126"
+          - generic [ref=e1278]: Uncommon
+          - generic [ref=e1279]:
+            - generic [ref=e1280]: "Owned:"
+            - button "−" [disabled] [ref=e1281]
+            - generic [ref=e1282]: "0"
+            - button "+" [ref=e1283] [cursor=pointer]
+        - generic [ref=e1284]:
+          - 'img "Sticker #127" [ref=e1285]'
+          - generic [ref=e1286]: "#127"
+          - generic [ref=e1287]: "Sticker #127"
+          - generic [ref=e1288]: Uncommon
+          - generic [ref=e1289]:
+            - generic [ref=e1290]: "Owned:"
+            - button "−" [disabled] [ref=e1291]
+            - generic [ref=e1292]: "0"
+            - button "+" [ref=e1293] [cursor=pointer]
+        - generic [ref=e1294]:
+          - 'img "Sticker #128" [ref=e1295]'
+          - generic [ref=e1296]: "#128"
+          - generic [ref=e1297]: "Sticker #128"
+          - generic [ref=e1298]: Uncommon
+          - generic [ref=e1299]:
+            - generic [ref=e1300]: "Owned:"
+            - button "−" [disabled] [ref=e1301]
+            - generic [ref=e1302]: "0"
+            - button "+" [ref=e1303] [cursor=pointer]
+        - generic [ref=e1304]:
+          - 'img "Sticker #129" [ref=e1305]'
+          - generic [ref=e1306]: "#129"
+          - generic [ref=e1307]: "Sticker #129"
+          - generic [ref=e1308]: Uncommon
+          - generic [ref=e1309]:
+            - generic [ref=e1310]: "Owned:"
+            - button "−" [disabled] [ref=e1311]
+            - generic [ref=e1312]: "0"
+            - button "+" [ref=e1313] [cursor=pointer]
+        - generic [ref=e1314]:
+          - 'img "Sticker #130" [ref=e1315]'
+          - generic [ref=e1316]: "#130"
+          - generic [ref=e1317]: "Sticker #130"
+          - generic [ref=e1318]: Uncommon
+          - generic [ref=e1319]:
+            - generic [ref=e1320]: "Owned:"
+            - button "−" [disabled] [ref=e1321]
+            - generic [ref=e1322]: "0"
+            - button "+" [ref=e1323] [cursor=pointer]
+        - generic [ref=e1324]:
+          - 'img "Sticker #131" [ref=e1325]'
+          - generic [ref=e1326]: "#131"
+          - generic [ref=e1327]: "Sticker #131"
+          - generic [ref=e1328]: Uncommon
+          - generic [ref=e1329]:
+            - generic [ref=e1330]: "Owned:"
+            - button "−" [disabled] [ref=e1331]
+            - generic [ref=e1332]: "0"
+            - button "+" [ref=e1333] [cursor=pointer]
+        - generic [ref=e1334]:
+          - 'img "Sticker #132" [ref=e1335]'
+          - generic [ref=e1336]: "#132"
+          - generic [ref=e1337]: "Sticker #132"
+          - generic [ref=e1338]: Uncommon
+          - generic [ref=e1339]:
+            - generic [ref=e1340]: "Owned:"
+            - button "−" [disabled] [ref=e1341]
+            - generic [ref=e1342]: "0"
+            - button "+" [ref=e1343] [cursor=pointer]
+        - generic [ref=e1344]:
+          - 'img "Sticker #133" [ref=e1345]'
+          - generic [ref=e1346]: "#133"
+          - generic [ref=e1347]: "Sticker #133"
+          - generic [ref=e1348]: Uncommon
+          - generic [ref=e1349]:
+            - generic [ref=e1350]: "Owned:"
+            - button "−" [disabled] [ref=e1351]
+            - generic [ref=e1352]: "0"
+            - button "+" [ref=e1353] [cursor=pointer]
+        - generic [ref=e1354]:
+          - 'img "Sticker #134" [ref=e1355]'
+          - generic [ref=e1356]: "#134"
+          - generic [ref=e1357]: "Sticker #134"
+          - generic [ref=e1358]: Uncommon
+          - generic [ref=e1359]:
+            - generic [ref=e1360]: "Owned:"
+            - button "−" [disabled] [ref=e1361]
+            - generic [ref=e1362]: "0"
+            - button "+" [ref=e1363] [cursor=pointer]
+        - generic [ref=e1364]:
+          - 'img "Sticker #135" [ref=e1365]'
+          - generic [ref=e1366]: "#135"
+          - generic [ref=e1367]: "Sticker #135"
+          - generic [ref=e1368]: Uncommon
+          - generic [ref=e1369]:
+            - generic [ref=e1370]: "Owned:"
+            - button "−" [disabled] [ref=e1371]
+            - generic [ref=e1372]: "0"
+            - button "+" [ref=e1373] [cursor=pointer]
+        - generic [ref=e1374]:
+          - 'img "Sticker #136" [ref=e1375]'
+          - generic [ref=e1376]: "#136"
+          - generic [ref=e1377]: "Sticker #136"
+          - generic [ref=e1378]: Uncommon
+          - generic [ref=e1379]:
+            - generic [ref=e1380]: "Owned:"
+            - button "−" [disabled] [ref=e1381]
+            - generic [ref=e1382]: "0"
+            - button "+" [ref=e1383] [cursor=pointer]
+        - generic [ref=e1384]:
+          - 'img "Sticker #137" [ref=e1385]'
+          - generic [ref=e1386]: "#137"
+          - generic [ref=e1387]: "Sticker #137"
+          - generic [ref=e1388]: Uncommon
+          - generic [ref=e1389]:
+            - generic [ref=e1390]: "Owned:"
+            - button "−" [disabled] [ref=e1391]
+            - generic [ref=e1392]: "0"
+            - button "+" [ref=e1393] [cursor=pointer]
+        - generic [ref=e1394]:
+          - 'img "Sticker #138" [ref=e1395]'
+          - generic [ref=e1396]: "#138"
+          - generic [ref=e1397]: "Sticker #138"
+          - generic [ref=e1398]: Uncommon
+          - generic [ref=e1399]:
+            - generic [ref=e1400]: "Owned:"
+            - button "−" [disabled] [ref=e1401]
+            - generic [ref=e1402]: "0"
+            - button "+" [ref=e1403] [cursor=pointer]
+        - generic [ref=e1404]:
+          - 'img "Sticker #139" [ref=e1405]'
+          - generic [ref=e1406]: "#139"
+          - generic [ref=e1407]: "Sticker #139"
+          - generic [ref=e1408]: Uncommon
+          - generic [ref=e1409]:
+            - generic [ref=e1410]: "Owned:"
+            - button "−" [disabled] [ref=e1411]
+            - generic [ref=e1412]: "0"
+            - button "+" [ref=e1413] [cursor=pointer]
+        - generic [ref=e1414]:
+          - 'img "Sticker #140" [ref=e1415]'
+          - generic [ref=e1416]: "#140"
+          - generic [ref=e1417]: "Sticker #140"
+          - generic [ref=e1418]: Uncommon
+          - generic [ref=e1419]:
+            - generic [ref=e1420]: "Owned:"
+            - button "−" [disabled] [ref=e1421]
+            - generic [ref=e1422]: "0"
+            - button "+" [ref=e1423] [cursor=pointer]
+        - generic [ref=e1424]:
+          - 'img "Sticker #141" [ref=e1425]'
+          - generic [ref=e1426]: "#141"
+          - generic [ref=e1427]: "Sticker #141"
+          - generic [ref=e1428]: Uncommon
+          - generic [ref=e1429]:
+            - generic [ref=e1430]: "Owned:"
+            - button "−" [disabled] [ref=e1431]
+            - generic [ref=e1432]: "0"
+            - button "+" [ref=e1433] [cursor=pointer]
+        - generic [ref=e1434]:
+          - 'img "Sticker #142" [ref=e1435]'
+          - generic [ref=e1436]: "#142"
+          - generic [ref=e1437]: "Sticker #142"
+          - generic [ref=e1438]: Uncommon
+          - generic [ref=e1439]:
+            - generic [ref=e1440]: "Owned:"
+            - button "−" [disabled] [ref=e1441]
+            - generic [ref=e1442]: "0"
+            - button "+" [ref=e1443] [cursor=pointer]
+        - generic [ref=e1444]:
+          - 'img "Sticker #143" [ref=e1445]'
+          - generic [ref=e1446]: "#143"
+          - generic [ref=e1447]: "Sticker #143"
+          - generic [ref=e1448]: Uncommon
+          - generic [ref=e1449]:
+            - generic [ref=e1450]: "Owned:"
+            - button "−" [disabled] [ref=e1451]
+            - generic [ref=e1452]: "0"
+            - button "+" [ref=e1453] [cursor=pointer]
+        - generic [ref=e1454]:
+          - 'img "Sticker #144" [ref=e1455]'
+          - generic [ref=e1456]: "#144"
+          - generic [ref=e1457]: "Sticker #144"
+          - generic [ref=e1458]: Uncommon
+          - generic [ref=e1459]:
+            - generic [ref=e1460]: "Owned:"
+            - button "−" [disabled] [ref=e1461]
+            - generic [ref=e1462]: "0"
+            - button "+" [ref=e1463] [cursor=pointer]
+        - generic [ref=e1464]:
+          - 'img "Sticker #145" [ref=e1465]'
+          - generic [ref=e1466]: "#145"
+          - generic [ref=e1467]: "Sticker #145"
+          - generic [ref=e1468]: Uncommon
+          - generic [ref=e1469]:
+            - generic [ref=e1470]: "Owned:"
+            - button "−" [disabled] [ref=e1471]
+            - generic [ref=e1472]: "0"
+            - button "+" [ref=e1473] [cursor=pointer]
+        - generic [ref=e1474]:
+          - 'img "Sticker #146" [ref=e1475]'
+          - generic [ref=e1476]: "#146"
+          - generic [ref=e1477]: "Sticker #146"
+          - generic [ref=e1478]: Uncommon
+          - generic [ref=e1479]:
+            - generic [ref=e1480]: "Owned:"
+            - button "−" [disabled] [ref=e1481]
+            - generic [ref=e1482]: "0"
+            - button "+" [ref=e1483] [cursor=pointer]
+        - generic [ref=e1484]:
+          - 'img "Sticker #147" [ref=e1485]'
+          - generic [ref=e1486]: "#147"
+          - generic [ref=e1487]: "Sticker #147"
+          - generic [ref=e1488]: Uncommon
+          - generic [ref=e1489]:
+            - generic [ref=e1490]: "Owned:"
+            - button "−" [disabled] [ref=e1491]
+            - generic [ref=e1492]: "0"
+            - button "+" [ref=e1493] [cursor=pointer]
+        - generic [ref=e1494]:
+          - 'img "Sticker #148" [ref=e1495]'
+          - generic [ref=e1496]: "#148"
+          - generic [ref=e1497]: "Sticker #148"
+          - generic [ref=e1498]: Uncommon
+          - generic [ref=e1499]:
+            - generic [ref=e1500]: "Owned:"
+            - button "−" [disabled] [ref=e1501]
+            - generic [ref=e1502]: "0"
+            - button "+" [ref=e1503] [cursor=pointer]
+        - generic [ref=e1504]:
+          - 'img "Sticker #149" [ref=e1505]'
+          - generic [ref=e1506]: "#149"
+          - generic [ref=e1507]: "Sticker #149"
+          - generic [ref=e1508]: Uncommon
+          - generic [ref=e1509]:
+            - generic [ref=e1510]: "Owned:"
+            - button "−" [disabled] [ref=e1511]
+            - generic [ref=e1512]: "0"
+            - button "+" [ref=e1513] [cursor=pointer]
+        - generic [ref=e1514]:
+          - 'img "Sticker #150" [ref=e1515]'
+          - generic [ref=e1516]: "#150"
+          - generic [ref=e1517]: "Sticker #150"
+          - generic [ref=e1518]: Uncommon
+          - generic [ref=e1519]:
+            - generic [ref=e1520]: "Owned:"
+            - button "−" [disabled] [ref=e1521]
+            - generic [ref=e1522]: "0"
+            - button "+" [ref=e1523] [cursor=pointer]
+        - generic [ref=e1524]:
+          - 'img "Sticker #151" [ref=e1525]'
+          - generic [ref=e1526]: "#151"
+          - generic [ref=e1527]: "Sticker #151"
+          - generic [ref=e1528]: Uncommon
+          - generic [ref=e1529]:
+            - generic [ref=e1530]: "Owned:"
+            - button "−" [disabled] [ref=e1531]
+            - generic [ref=e1532]: "0"
+            - button "+" [ref=e1533] [cursor=pointer]
+        - generic [ref=e1534]:
+          - 'img "Sticker #152" [ref=e1535]'
+          - generic [ref=e1536]: "#152"
+          - generic [ref=e1537]: "Sticker #152"
+          - generic [ref=e1538]: Uncommon
+          - generic [ref=e1539]:
+            - generic [ref=e1540]: "Owned:"
+            - button "−" [disabled] [ref=e1541]
+            - generic [ref=e1542]: "0"
+            - button "+" [ref=e1543] [cursor=pointer]
+        - generic [ref=e1544]:
+          - 'img "Sticker #153" [ref=e1545]'
+          - generic [ref=e1546]: "#153"
+          - generic [ref=e1547]: "Sticker #153"
+          - generic [ref=e1548]: Uncommon
+          - generic [ref=e1549]:
+            - generic [ref=e1550]: "Owned:"
+            - button "−" [disabled] [ref=e1551]
+            - generic [ref=e1552]: "0"
+            - button "+" [ref=e1553] [cursor=pointer]
+        - generic [ref=e1554]:
+          - 'img "Sticker #154" [ref=e1555]'
+          - generic [ref=e1556]: "#154"
+          - generic [ref=e1557]: "Sticker #154"
+          - generic [ref=e1558]: Uncommon
+          - generic [ref=e1559]:
+            - generic [ref=e1560]: "Owned:"
+            - button "−" [disabled] [ref=e1561]
+            - generic [ref=e1562]: "0"
+            - button "+" [ref=e1563] [cursor=pointer]
+        - generic [ref=e1564]:
+          - 'img "Sticker #155" [ref=e1565]'
+          - generic [ref=e1566]: "#155"
+          - generic [ref=e1567]: "Sticker #155"
+          - generic [ref=e1568]: Uncommon
+          - generic [ref=e1569]:
+            - generic [ref=e1570]: "Owned:"
+            - button "−" [disabled] [ref=e1571]
+            - generic [ref=e1572]: "0"
+            - button "+" [ref=e1573] [cursor=pointer]
+        - generic [ref=e1574]:
+          - 'img "Sticker #156" [ref=e1575]'
+          - generic [ref=e1576]: "#156"
+          - generic [ref=e1577]: "Sticker #156"
+          - generic [ref=e1578]: Uncommon
+          - generic [ref=e1579]:
+            - generic [ref=e1580]: "Owned:"
+            - button "−" [disabled] [ref=e1581]
+            - generic [ref=e1582]: "0"
+            - button "+" [ref=e1583] [cursor=pointer]
+        - generic [ref=e1584]:
+          - 'img "Sticker #157" [ref=e1585]'
+          - generic [ref=e1586]: "#157"
+          - generic [ref=e1587]: "Sticker #157"
+          - generic [ref=e1588]: Uncommon
+          - generic [ref=e1589]:
+            - generic [ref=e1590]: "Owned:"
+            - button "−" [disabled] [ref=e1591]
+            - generic [ref=e1592]: "0"
+            - button "+" [ref=e1593] [cursor=pointer]
+        - generic [ref=e1594]:
+          - 'img "Sticker #158" [ref=e1595]'
+          - generic [ref=e1596]: "#158"
+          - generic [ref=e1597]: "Sticker #158"
+          - generic [ref=e1598]: Uncommon
+          - generic [ref=e1599]:
+            - generic [ref=e1600]: "Owned:"
+            - button "−" [disabled] [ref=e1601]
+            - generic [ref=e1602]: "0"
+            - button "+" [ref=e1603] [cursor=pointer]
+        - generic [ref=e1604]:
+          - 'img "Sticker #159" [ref=e1605]'
+          - generic [ref=e1606]: "#159"
+          - generic [ref=e1607]: "Sticker #159"
+          - generic [ref=e1608]: Uncommon
+          - generic [ref=e1609]:
+            - generic [ref=e1610]: "Owned:"
+            - button "−" [disabled] [ref=e1611]
+            - generic [ref=e1612]: "0"
+            - button "+" [ref=e1613] [cursor=pointer]
+        - generic [ref=e1614]:
+          - 'img "Sticker #160" [ref=e1615]'
+          - generic [ref=e1616]: "#160"
+          - generic [ref=e1617]: "Sticker #160"
+          - generic [ref=e1618]: Uncommon
+          - generic [ref=e1619]:
+            - generic [ref=e1620]: "Owned:"
+            - button "−" [disabled] [ref=e1621]
+            - generic [ref=e1622]: "0"
+            - button "+" [ref=e1623] [cursor=pointer]
+        - generic [ref=e1624]:
+          - 'img "Sticker #161" [ref=e1625]'
+          - generic [ref=e1626]: "#161"
+          - generic [ref=e1627]: "Sticker #161"
+          - generic [ref=e1628]: Uncommon
+          - generic [ref=e1629]:
+            - generic [ref=e1630]: "Owned:"
+            - button "−" [disabled] [ref=e1631]
+            - generic [ref=e1632]: "0"
+            - button "+" [ref=e1633] [cursor=pointer]
+        - generic [ref=e1634]:
+          - 'img "Sticker #162" [ref=e1635]'
+          - generic [ref=e1636]: "#162"
+          - generic [ref=e1637]: "Sticker #162"
+          - generic [ref=e1638]: Uncommon
+          - generic [ref=e1639]:
+            - generic [ref=e1640]: "Owned:"
+            - button "−" [disabled] [ref=e1641]
+            - generic [ref=e1642]: "0"
+            - button "+" [ref=e1643] [cursor=pointer]
+        - generic [ref=e1644]:
+          - 'img "Sticker #163" [ref=e1645]'
+          - generic [ref=e1646]: "#163"
+          - generic [ref=e1647]: "Sticker #163"
+          - generic [ref=e1648]: Uncommon
+          - generic [ref=e1649]:
+            - generic [ref=e1650]: "Owned:"
+            - button "−" [disabled] [ref=e1651]
+            - generic [ref=e1652]: "0"
+            - button "+" [ref=e1653] [cursor=pointer]
+        - generic [ref=e1654]:
+          - 'img "Sticker #164" [ref=e1655]'
+          - generic [ref=e1656]: "#164"
+          - generic [ref=e1657]: "Sticker #164"
+          - generic [ref=e1658]: Uncommon
+          - generic [ref=e1659]:
+            - generic [ref=e1660]: "Owned:"
+            - button "−" [disabled] [ref=e1661]
+            - generic [ref=e1662]: "0"
+            - button "+" [ref=e1663] [cursor=pointer]
+        - generic [ref=e1664]:
+          - 'img "Sticker #165" [ref=e1665]'
+          - generic [ref=e1666]: "#165"
+          - generic [ref=e1667]: "Sticker #165"
+          - generic [ref=e1668]: Uncommon
+          - generic [ref=e1669]:
+            - generic [ref=e1670]: "Owned:"
+            - button "−" [disabled] [ref=e1671]
+            - generic [ref=e1672]: "0"
+            - button "+" [ref=e1673] [cursor=pointer]
+        - generic [ref=e1674]:
+          - 'img "Sticker #166" [ref=e1675]'
+          - generic [ref=e1676]: "#166"
+          - generic [ref=e1677]: "Sticker #166"
+          - generic [ref=e1678]: Uncommon
+          - generic [ref=e1679]:
+            - generic [ref=e1680]: "Owned:"
+            - button "−" [disabled] [ref=e1681]
+            - generic [ref=e1682]: "0"
+            - button "+" [ref=e1683] [cursor=pointer]
+        - generic [ref=e1684]:
+          - 'img "Sticker #167" [ref=e1685]'
+          - generic [ref=e1686]: "#167"
+          - generic [ref=e1687]: "Sticker #167"
+          - generic [ref=e1688]: Uncommon
+          - generic [ref=e1689]:
+            - generic [ref=e1690]: "Owned:"
+            - button "−" [disabled] [ref=e1691]
+            - generic [ref=e1692]: "0"
+            - button "+" [ref=e1693] [cursor=pointer]
+        - generic [ref=e1694]:
+          - 'img "Sticker #168" [ref=e1695]'
+          - generic [ref=e1696]: "#168"
+          - generic [ref=e1697]: "Sticker #168"
+          - generic [ref=e1698]: Uncommon
+          - generic [ref=e1699]:
+            - generic [ref=e1700]: "Owned:"
+            - button "−" [disabled] [ref=e1701]
+            - generic [ref=e1702]: "0"
+            - button "+" [ref=e1703] [cursor=pointer]
+        - generic [ref=e1704]:
+          - 'img "Sticker #169" [ref=e1705]'
+          - generic [ref=e1706]: "#169"
+          - generic [ref=e1707]: "Sticker #169"
+          - generic [ref=e1708]: Uncommon
+          - generic [ref=e1709]:
+            - generic [ref=e1710]: "Owned:"
+            - button "−" [disabled] [ref=e1711]
+            - generic [ref=e1712]: "0"
+            - button "+" [ref=e1713] [cursor=pointer]
+        - generic [ref=e1714]:
+          - 'img "Sticker #170" [ref=e1715]'
+          - generic [ref=e1716]: "#170"
+          - generic [ref=e1717]: "Sticker #170"
+          - generic [ref=e1718]: Uncommon
+          - generic [ref=e1719]:
+            - generic [ref=e1720]: "Owned:"
+            - button "−" [disabled] [ref=e1721]
+            - generic [ref=e1722]: "0"
+            - button "+" [ref=e1723] [cursor=pointer]
+        - generic [ref=e1724]:
+          - 'img "Sticker #171" [ref=e1725]'
+          - generic [ref=e1726]: "#171"
+          - generic [ref=e1727]: "Sticker #171"
+          - generic [ref=e1728]: Rare
+          - generic [ref=e1729]:
+            - generic [ref=e1730]: "Owned:"
+            - button "−" [disabled] [ref=e1731]
+            - generic [ref=e1732]: "0"
+            - button "+" [ref=e1733] [cursor=pointer]
+        - generic [ref=e1734]:
+          - 'img "Sticker #172" [ref=e1735]'
+          - generic [ref=e1736]: "#172"
+          - generic [ref=e1737]: "Sticker #172"
+          - generic [ref=e1738]: Rare
+          - generic [ref=e1739]:
+            - generic [ref=e1740]: "Owned:"
+            - button "−" [disabled] [ref=e1741]
+            - generic [ref=e1742]: "0"
+            - button "+" [ref=e1743] [cursor=pointer]
+        - generic [ref=e1744]:
+          - 'img "Sticker #173" [ref=e1745]'
+          - generic [ref=e1746]: "#173"
+          - generic [ref=e1747]: "Sticker #173"
+          - generic [ref=e1748]: Rare
+          - generic [ref=e1749]:
+            - generic [ref=e1750]: "Owned:"
+            - button "−" [disabled] [ref=e1751]
+            - generic [ref=e1752]: "0"
+            - button "+" [ref=e1753] [cursor=pointer]
+        - generic [ref=e1754]:
+          - 'img "Sticker #174" [ref=e1755]'
+          - generic [ref=e1756]: "#174"
+          - generic [ref=e1757]: "Sticker #174"
+          - generic [ref=e1758]: Rare
+          - generic [ref=e1759]:
+            - generic [ref=e1760]: "Owned:"
+            - button "−" [disabled] [ref=e1761]
+            - generic [ref=e1762]: "0"
+            - button "+" [ref=e1763] [cursor=pointer]
+        - generic [ref=e1764]:
+          - 'img "Sticker #175" [ref=e1765]'
+          - generic [ref=e1766]: "#175"
+          - generic [ref=e1767]: "Sticker #175"
+          - generic [ref=e1768]: Rare
+          - generic [ref=e1769]:
+            - generic [ref=e1770]: "Owned:"
+            - button "−" [disabled] [ref=e1771]
+            - generic [ref=e1772]: "0"
+            - button "+" [ref=e1773] [cursor=pointer]
+        - generic [ref=e1774]:
+          - 'img "Sticker #176" [ref=e1775]'
+          - generic [ref=e1776]: "#176"
+          - generic [ref=e1777]: "Sticker #176"
+          - generic [ref=e1778]: Rare
+          - generic [ref=e1779]:
+            - generic [ref=e1780]: "Owned:"
+            - button "−" [disabled] [ref=e1781]
+            - generic [ref=e1782]: "0"
+            - button "+" [ref=e1783] [cursor=pointer]
+        - generic [ref=e1784]:
+          - 'img "Sticker #177" [ref=e1785]'
+          - generic [ref=e1786]: "#177"
+          - generic [ref=e1787]: "Sticker #177"
+          - generic [ref=e1788]: Rare
+          - generic [ref=e1789]:
+            - generic [ref=e1790]: "Owned:"
+            - button "−" [disabled] [ref=e1791]
+            - generic [ref=e1792]: "0"
+            - button "+" [ref=e1793] [cursor=pointer]
+        - generic [ref=e1794]:
+          - 'img "Sticker #178" [ref=e1795]'
+          - generic [ref=e1796]: "#178"
+          - generic [ref=e1797]: "Sticker #178"
+          - generic [ref=e1798]: Rare
+          - generic [ref=e1799]:
+            - generic [ref=e1800]: "Owned:"
+            - button "−" [disabled] [ref=e1801]
+            - generic [ref=e1802]: "0"
+            - button "+" [ref=e1803] [cursor=pointer]
+        - generic [ref=e1804]:
+          - 'img "Sticker #179" [ref=e1805]'
+          - generic [ref=e1806]: "#179"
+          - generic [ref=e1807]: "Sticker #179"
+          - generic [ref=e1808]: Rare
+          - generic [ref=e1809]:
+            - generic [ref=e1810]: "Owned:"
+            - button "−" [disabled] [ref=e1811]
+            - generic [ref=e1812]: "0"
+            - button "+" [ref=e1813] [cursor=pointer]
+        - generic [ref=e1814]:
+          - 'img "Sticker #180" [ref=e1815]'
+          - generic [ref=e1816]: "#180"
+          - generic [ref=e1817]: "Sticker #180"
+          - generic [ref=e1818]: Rare
+          - generic [ref=e1819]:
+            - generic [ref=e1820]: "Owned:"
+            - button "−" [disabled] [ref=e1821]
+            - generic [ref=e1822]: "0"
+            - button "+" [ref=e1823] [cursor=pointer]
+        - generic [ref=e1824]:
+          - 'img "Sticker #181" [ref=e1825]'
+          - generic [ref=e1826]: "#181"
+          - generic [ref=e1827]: "Sticker #181"
+          - generic [ref=e1828]: Rare
+          - generic [ref=e1829]:
+            - generic [ref=e1830]: "Owned:"
+            - button "−" [disabled] [ref=e1831]
+            - generic [ref=e1832]: "0"
+            - button "+" [ref=e1833] [cursor=pointer]
+        - generic [ref=e1834]:
+          - 'img "Sticker #182" [ref=e1835]'
+          - generic [ref=e1836]: "#182"
+          - generic [ref=e1837]: "Sticker #182"
+          - generic [ref=e1838]: Rare
+          - generic [ref=e1839]:
+            - generic [ref=e1840]: "Owned:"
+            - button "−" [disabled] [ref=e1841]
+            - generic [ref=e1842]: "0"
+            - button "+" [ref=e1843] [cursor=pointer]
+        - generic [ref=e1844]:
+          - 'img "Sticker #183" [ref=e1845]'
+          - generic [ref=e1846]: "#183"
+          - generic [ref=e1847]: "Sticker #183"
+          - generic [ref=e1848]: Rare
+          - generic [ref=e1849]:
+            - generic [ref=e1850]: "Owned:"
+            - button "−" [disabled] [ref=e1851]
+            - generic [ref=e1852]: "0"
+            - button "+" [ref=e1853] [cursor=pointer]
+        - generic [ref=e1854]:
+          - 'img "Sticker #184" [ref=e1855]'
+          - generic [ref=e1856]: "#184"
+          - generic [ref=e1857]: "Sticker #184"
+          - generic [ref=e1858]: Rare
+          - generic [ref=e1859]:
+            - generic [ref=e1860]: "Owned:"
+            - button "−" [disabled] [ref=e1861]
+            - generic [ref=e1862]: "0"
+            - button "+" [ref=e1863] [cursor=pointer]
+        - generic [ref=e1864]:
+          - 'img "Sticker #185" [ref=e1865]'
+          - generic [ref=e1866]: "#185"
+          - generic [ref=e1867]: "Sticker #185"
+          - generic [ref=e1868]: Rare
+          - generic [ref=e1869]:
+            - generic [ref=e1870]: "Owned:"
+            - button "−" [disabled] [ref=e1871]
+            - generic [ref=e1872]: "0"
+            - button "+" [ref=e1873] [cursor=pointer]
+        - generic [ref=e1874]:
+          - 'img "Sticker #186" [ref=e1875]'
+          - generic [ref=e1876]: "#186"
+          - generic [ref=e1877]: "Sticker #186"
+          - generic [ref=e1878]: Rare
+          - generic [ref=e1879]:
+            - generic [ref=e1880]: "Owned:"
+            - button "−" [disabled] [ref=e1881]
+            - generic [ref=e1882]: "0"
+            - button "+" [ref=e1883] [cursor=pointer]
+        - generic [ref=e1884]:
+          - 'img "Sticker #187" [ref=e1885]'
+          - generic [ref=e1886]: "#187"
+          - generic [ref=e1887]: "Sticker #187"
+          - generic [ref=e1888]: Rare
+          - generic [ref=e1889]:
+            - generic [ref=e1890]: "Owned:"
+            - button "−" [disabled] [ref=e1891]
+            - generic [ref=e1892]: "0"
+            - button "+" [ref=e1893] [cursor=pointer]
+        - generic [ref=e1894]:
+          - 'img "Sticker #188" [ref=e1895]'
+          - generic [ref=e1896]: "#188"
+          - generic [ref=e1897]: "Sticker #188"
+          - generic [ref=e1898]: Rare
+          - generic [ref=e1899]:
+            - generic [ref=e1900]: "Owned:"
+            - button "−" [disabled] [ref=e1901]
+            - generic [ref=e1902]: "0"
+            - button "+" [ref=e1903] [cursor=pointer]
+        - generic [ref=e1904]:
+          - 'img "Sticker #189" [ref=e1905]'
+          - generic [ref=e1906]: "#189"
+          - generic [ref=e1907]: "Sticker #189"
+          - generic [ref=e1908]: Rare
+          - generic [ref=e1909]:
+            - generic [ref=e1910]: "Owned:"
+            - button "−" [disabled] [ref=e1911]
+            - generic [ref=e1912]: "0"
+            - button "+" [ref=e1913] [cursor=pointer]
+        - generic [ref=e1914]:
+          - 'img "Sticker #190" [ref=e1915]'
+          - generic [ref=e1916]: "#190"
+          - generic [ref=e1917]: "Sticker #190"
+          - generic [ref=e1918]: Rare
+          - generic [ref=e1919]:
+            - generic [ref=e1920]: "Owned:"
+            - button "−" [disabled] [ref=e1921]
+            - generic [ref=e1922]: "0"
+            - button "+" [ref=e1923] [cursor=pointer]
+        - generic [ref=e1924]:
+          - 'img "Sticker #191" [ref=e1925]'
+          - generic [ref=e1926]: "#191"
+          - generic [ref=e1927]: "Sticker #191"
+          - generic [ref=e1928]: UltraRare
+          - generic [ref=e1929]:
+            - generic [ref=e1930]: "Owned:"
+            - button "−" [disabled] [ref=e1931]
+            - generic [ref=e1932]: "0"
+            - button "+" [ref=e1933] [cursor=pointer]
+        - generic [ref=e1934]:
+          - 'img "Sticker #192" [ref=e1935]'
+          - generic [ref=e1936]: "#192"
+          - generic [ref=e1937]: "Sticker #192"
+          - generic [ref=e1938]: UltraRare
+          - generic [ref=e1939]:
+            - generic [ref=e1940]: "Owned:"
+            - button "−" [disabled] [ref=e1941]
+            - generic [ref=e1942]: "0"
+            - button "+" [ref=e1943] [cursor=pointer]
+        - generic [ref=e1944]:
+          - 'img "Sticker #193" [ref=e1945]'
+          - generic [ref=e1946]: "#193"
+          - generic [ref=e1947]: "Sticker #193"
+          - generic [ref=e1948]: UltraRare
+          - generic [ref=e1949]:
+            - generic [ref=e1950]: "Owned:"
+            - button "−" [disabled] [ref=e1951]
+            - generic [ref=e1952]: "0"
+            - button "+" [ref=e1953] [cursor=pointer]
+        - generic [ref=e1954]:
+          - 'img "Sticker #194" [ref=e1955]'
+          - generic [ref=e1956]: "#194"
+          - generic [ref=e1957]: "Sticker #194"
+          - generic [ref=e1958]: UltraRare
+          - generic [ref=e1959]:
+            - generic [ref=e1960]: "Owned:"
+            - button "−" [disabled] [ref=e1961]
+            - generic [ref=e1962]: "0"
+            - button "+" [ref=e1963] [cursor=pointer]
+        - generic [ref=e1964]:
+          - 'img "Sticker #195" [ref=e1965]'
+          - generic [ref=e1966]: "#195"
+          - generic [ref=e1967]: "Sticker #195"
+          - generic [ref=e1968]: UltraRare
+          - generic [ref=e1969]:
+            - generic [ref=e1970]: "Owned:"
+            - button "−" [disabled] [ref=e1971]
+            - generic [ref=e1972]: "0"
+            - button "+" [ref=e1973] [cursor=pointer]
+        - generic [ref=e1974]:
+          - 'img "Sticker #196" [ref=e1975]'
+          - generic [ref=e1976]: "#196"
+          - generic [ref=e1977]: "Sticker #196"
+          - generic [ref=e1978]: UltraRare
+          - generic [ref=e1979]:
+            - generic [ref=e1980]: "Owned:"
+            - button "−" [disabled] [ref=e1981]
+            - generic [ref=e1982]: "0"
+            - button "+" [ref=e1983] [cursor=pointer]
+        - generic [ref=e1984]:
+          - 'img "Sticker #197" [ref=e1985]'
+          - generic [ref=e1986]: "#197"
+          - generic [ref=e1987]: "Sticker #197"
+          - generic [ref=e1988]: UltraRare
+          - generic [ref=e1989]:
+            - generic [ref=e1990]: "Owned:"
+            - button "−" [disabled] [ref=e1991]
+            - generic [ref=e1992]: "0"
+            - button "+" [ref=e1993] [cursor=pointer]
+        - generic [ref=e1994]:
+          - 'img "Sticker #198" [ref=e1995]'
+          - generic [ref=e1996]: "#198"
+          - generic [ref=e1997]: "Sticker #198"
+          - generic [ref=e1998]: UltraRare
+          - generic [ref=e1999]:
+            - generic [ref=e2000]: "Owned:"
+            - button "−" [disabled] [ref=e2001]
+            - generic [ref=e2002]: "0"
+            - button "+" [ref=e2003] [cursor=pointer]
+        - generic [ref=e2004]:
+          - 'img "Sticker #199" [ref=e2005]'
+          - generic [ref=e2006]: "#199"
+          - generic [ref=e2007]: "Sticker #199"
+          - generic [ref=e2008]: UltraRare
+          - generic [ref=e2009]:
+            - generic [ref=e2010]: "Owned:"
+            - button "−" [disabled] [ref=e2011]
+            - generic [ref=e2012]: "0"
+            - button "+" [ref=e2013] [cursor=pointer]
+        - generic [ref=e2014]:
+          - 'img "Sticker #200" [ref=e2015]'
+          - generic [ref=e2016]: "#200"
+          - generic [ref=e2017]: "Sticker #200"
+          - generic [ref=e2018]: UltraRare
+          - generic [ref=e2019]:
+            - generic [ref=e2020]: "Owned:"
+            - button "−" [disabled] [ref=e2021]
+            - generic [ref=e2022]: "0"
+            - button "+" [ref=e2023] [cursor=pointer]
+  - generic [ref=e2024]:
+    - text: An unhandled error has occurred.
+    - link "Reload" [ref=e2025] [cursor=pointer]:
+      - /url: .
+    - text: 🗙

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200" height="280" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#CE1126;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#CE1126dd;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="rarityGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#CD7F32;stop-opacity:0.3" />
+      <stop offset="50%" style="stop-color:#CD7F32;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#CD7F32;stop-opacity:0.3" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="200" height="280" fill="url(#cardGradient)"/>
+  
+  <!-- Rarity shimmer -->
+  <rect width="200" height="280" fill="url(#rarityGradient)"/>
+  
+  <!-- Border -->
+  <rect width="200" height="280" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.8"/>
+  
+  <!-- Top banner with team -->
+  <rect width="200" height="50" fill="#FFFFFF" opacity="0.9"/>
+  <text x="100" y="35" font-family="Arial, sans-serif" font-size="24" font-weight="bold" 
+        text-anchor="middle" fill="#CE1126">
+    SCB
+  </text>
+  
+  <!-- Number badge (top-left) -->
+  <circle cx="30" cy="90" r="22" fill="#FFFFFF" opacity="0.95"/>
+  <text x="30" y="100" font-family="Arial, sans-serif" font-size="28" font-weight="bold" 
+        text-anchor="middle" fill="#CE1126">
+    144
+  </text>
+  
+  <!-- Player name area -->
+  <rect x="10" y="140" width="180" height="70" fill="#FFFFFF" opacity="0.15" rx="4"/>
+  <text x="100" y="165" font-family="Arial, sans-serif" font-size="14" font-weight="bold" 
+        text-anchor="middle" fill="#FFFFFF">
+    Mário Rui
+  </text>
+  <text x="100" y="185" font-family="Arial, sans-serif" font-size="13" 
+        text-anchor="middle" fill="#FFFFFF">
+    Portugal
+  </text>
+  
+  <!-- Rarity badge (bottom) -->
+  <rect x="10" y="230" width="180" height="30" fill="#FFFFFF" opacity="0.2" rx="3"/>
+  <text x="100" y="252" font-family="Arial, sans-serif" font-size="12" font-weight="bold" 
+        text-anchor="middle" fill="#CD7F32">
+    Uncommon
+  </text>
+</svg>

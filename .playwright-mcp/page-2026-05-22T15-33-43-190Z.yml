@@ -1,0 +1,19 @@
+- generic [ref=e2]:
+  - heading "Log in" [active] [level=1] [ref=e3]
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]: Email
+      - textbox "Email" [ref=e8]:
+        - /placeholder: name@example.com
+    - generic [ref=e9]:
+      - generic [ref=e10]: Password
+      - textbox "Password" [ref=e11]:
+        - /placeholder: password
+    - generic [ref=e13]:
+      - checkbox "Remember me" [ref=e14]
+      - text: Remember me
+    - button "Log in" [ref=e16] [cursor=pointer]
+  - generic [ref=e17]:
+    - strong [ref=e18]: "Demo credentials:"
+    - text: admin@template.local / Admin123!
+    - text: user@template.local / User123!

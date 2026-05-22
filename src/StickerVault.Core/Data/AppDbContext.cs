@@ -36,14 +36,14 @@ public class AppDbContext : IdentityDbContext<ApplicationUser>
             entity.HasOne(e => e.Sticker).WithMany().HasForeignKey(e => e.StickerId).OnDelete(DeleteBehavior.Restrict);
         });
 
-        // Seed 200 stickers
+        // Seed 200 stickers with Portuguese football team cards
         var stickers = Enumerable.Range(1, 200).Select(n => new Sticker
         {
             Id = n,
             Name = $"Sticker #{n}",
             Number = n,
-            SeriesName = "World Cup 2026",
-            PictureUrl = "/images/stickers/placeholder.png",
+            SeriesName = "Portugal Football 2026",
+            PictureUrl = $"/images/stickers/sticker-{n}.svg",
             Rarity = n <= 120 ? Rarity.Common : n <= 170 ? Rarity.Uncommon : n <= 190 ? Rarity.Rare : Rarity.UltraRare
         }).ToArray();
 

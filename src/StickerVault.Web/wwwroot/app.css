@@ -324,6 +324,16 @@ h1:focus {
   border-color: #eab308;
   box-shadow: 0 0 8px rgba(234, 179, 8, 0.3);
 }
+.sticker-image {
+  width: 100%;
+  max-width: 120px;
+  height: auto;
+  border-radius: calc(var(--radius) - 2px);
+  margin-bottom: 0.75rem;
+  object-fit: cover;
+  aspect-ratio: 1;
+  background-color: var(--muted);
+}
 .sticker-number {
   font-size: 1.25rem;
   font-weight: 700;

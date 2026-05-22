@@ -45,6 +45,7 @@
             var isOwned = owned > 0;
 
             <div class="sticker-card @(isOwned ? "owned" : "missing") @(item.Rarity == Core.Entities.Rarity.UltraRare ? "ultra-rare" : "")">
+                <img src="@item.PictureUrl" alt="@item.Name" class="sticker-image" />
                 <div class="sticker-number">#@item.Number</div>
                 <div class="sticker-name">@item.Name</div>
                 <span class="badge rarity-@item.Rarity.ToString().ToLower()">@item.Rarity</span>

@@ -1,0 +1,2 @@
+[   19344ms] [INFO] [2026-05-22T15:34:06.527Z] Information: Normalizing '_blazor' to 'http://localhost:5249/_blazor'. @ http://localhost:5249/_framework/blazor.web.ej96puwv3k.js:0
+[   19382ms] [INFO] [2026-05-22T15:34:06.566Z] Information: WebSocket connected to ws://localhost:5249/_blazor?id=5Hd-byi1jW_il7ssS1frSQ. @ http://localhost:5249/_framework/blazor.web.ej96puwv3k.js:0
