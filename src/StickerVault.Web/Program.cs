@@ -5,6 +5,7 @@ using StickerVault.Web.Components;
 using StickerVault.Web.Components.Account;
 using StickerVault.Core.Data;
 using StickerVault.Core.Entities;
+using StickerVault.Core.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -35,6 +36,9 @@ builder.Services.ConfigureApplicationCookie(options =>
 });
 
 builder.Services.AddSingleton<IEmailSender<ApplicationUser>, IdentityNoOpEmailSender>();
+
+builder.Services.AddScoped<ICollectionService, CollectionService>();
+builder.Services.AddScoped<ITradeService, TradeService>();
 
 var app = builder.Build();
 
