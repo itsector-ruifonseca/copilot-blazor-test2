@@ -1,0 +1,157 @@
+@page "/collection"
+@attribute [Authorize]
+@layout AuthenticatedLayout
+@rendermode InteractiveServer
+
+@using Microsoft.AspNetCore.Identity
+@using Microsoft.EntityFrameworkCore
+@using StickerVault.Core.Data
+@using StickerVault.Core.Services
+
+@inject AuthenticationStateProvider AuthenticationStateProvider
+@inject UserManager<ApplicationUser> UserManager
+@inject ICollectionService CollectionService
+@inject AppDbContext Db
+
+<PageTitle>My Collection — StickerVault</PageTitle>
+
+<h1>My Collection</h1>
+
+<div class="filter-bar">
+    <input type="text" placeholder="Search by name or number..." @bind="searchText" @bind:event="oninput" @bind:after="ApplyFilters" class="filter-input" />
+    <select @bind="selectedRarity" @bind:after="ApplyFilters" class="filter-select">
+        <option value="">All Rarities</option>
+        <option value="Common">Common</option>
+        <option value="Uncommon">Uncommon</option>
+        <option value="Rare">Rare</option>
+        <option value="UltraRare">Ultra Rare</option>
+    </select>
+    <label class="filter-toggle">
+        <input type="checkbox" @bind="onlyOwned" @bind:after="ApplyFilters" /> Only Owned
+    </label>
+    <label class="filter-toggle">
+        <input type="checkbox" @bind="onlyMissing" @bind:after="ApplyFilters" /> Only Missing
+    </label>
+</div>
+
+@if (filteredStickers is not null)
+{
+    <div class="sticker-grid">
+        @foreach (var item in filteredStickers)
+        {
+            var entry = userEntries.FirstOrDefault(e => e.StickerId == item.Id);
+            var owned = entry?.OwnedCount ?? 0;
+            var forTrade = entry?.ForTradeCount ?? 0;
+            var isOwned = owned > 0;
+
+            <div class="sticker-card @(isOwned ? "owned" : "missing") @(item.Rarity == Core.Entities.Rarity.UltraRare ? "ultra-rare" : "")">
+                <div class="sticker-number">#@item.Number</div>
+                <div class="sticker-name">@item.Name</div>
+                <span class="badge rarity-@item.Rarity.ToString().ToLower()">@item.Rarity</span>
+
+                <div class="sticker-controls">
+                    <span>Owned:</span>
+                    <button class="btn-sm" @onclick="() => DecrementOwned(item.Id, owned)" disabled="@(owned <= 0)">−</button>
+                    <span class="count">@owned</span>
+                    <button class="btn-sm" @onclick="() => IncrementOwned(item.Id, owned)">+</button>
+                </div>
+
+                @if (owned > 0)
+                {
+                    <div class="sticker-controls">
+                        <span>For Trade:</span>
+                        <button class="btn-sm" @onclick="() => DecrementForTrade(item.Id, forTrade)" disabled="@(forTrade <= 0)">−</button>
+                        <span class="count">@forTrade</span>
+                        <button class="btn-sm" @onclick="() => IncrementForTrade(item.Id, forTrade, owned)" disabled="@(forTrade >= owned)">+</button>
+                    </div>
+                }
+            </div>
+        }
+    </div>
+}
+
+@code {
+    private string? userId;
+    private List<Core.Entities.Sticker> allStickers = new();
+    private List<Core.Entities.Sticker> filteredStickers = new();
+    private List<Core.Entities.UserStickerEntry> userEntries = new();
+
+    private string searchText = "";
+    private string selectedRarity = "";
+    private bool onlyOwned;
+    private bool onlyMissing;
+
+    protected override async Task OnInitializedAsync()
+    {
+        var authState = await AuthenticationStateProvider.GetAuthenticationStateAsync();
+        var user = await UserManager.GetUserAsync(authState.User);
+        if (user is null) return;
+        userId = user.Id;
+
+        allStickers = await Db.Stickers.OrderBy(s => s.Number).ToListAsync();
+        userEntries = (await CollectionService.GetCollectionAsync(userId)).ToList();
+        ApplyFilters();
+    }
+
+    private void ApplyFilters()
+    {
+        var query = allStickers.AsEnumerable();
+
+        if (!string.IsNullOrWhiteSpace(searchText))
+        {
+            var s = searchText.Trim().ToLower();
+            query = query.Where(st => st.Name.ToLower().Contains(s) || st.Number.ToString().Contains(s));
+        }
+
+        if (!string.IsNullOrEmpty(selectedRarity) && Enum.TryParse<Core.Entities.Rarity>(selectedRarity, out var rarity))
+        {
+            query = query.Where(st => st.Rarity == rarity);
+        }
+
+        if (onlyOwned)
+        {
+            var ownedIds = userEntries.Where(e => e.OwnedCount > 0).Select(e => e.StickerId).ToHashSet();
+            query = query.Where(st => ownedIds.Contains(st.Id));
+        }
+
+        if (onlyMissing)
+        {
+            var ownedIds = userEntries.Where(e => e.OwnedCount > 0).Select(e => e.StickerId).ToHashSet();
+            query = query.Where(st => !ownedIds.Contains(st.Id));
+        }
+
+        filteredStickers = query.ToList();
+    }
+
+    private async Task IncrementOwned(int stickerId, int current)
+    {
+        if (userId is null) return;
+        await CollectionService.UpsertStickerEntryAsync(userId, stickerId, current + 1);
+        userEntries = (await CollectionService.GetCollectionAsync(userId)).ToList();
+        ApplyFilters();
+    }
+
+    private async Task DecrementOwned(int stickerId, int current)
+    {
+        if (userId is null || current <= 0) return;
+        await CollectionService.UpsertStickerEntryAsync(userId, stickerId, current - 1);
+        userEntries = (await CollectionService.GetCollectionAsync(userId)).ToList();
+        ApplyFilters();
+    }
+
+    private async Task IncrementForTrade(int stickerId, int current, int owned)
+    {
+        if (userId is null || current >= owned) return;
+        await CollectionService.SetForTradeAsync(userId, stickerId, current + 1);
+        userEntries = (await CollectionService.GetCollectionAsync(userId)).ToList();
+        ApplyFilters();
+    }
+
+    private async Task DecrementForTrade(int stickerId, int current)
+    {
+        if (userId is null || current <= 0) return;
+        await CollectionService.SetForTradeAsync(userId, stickerId, current - 1);
+        userEntries = (await CollectionService.GetCollectionAsync(userId)).ToList();
+        ApplyFilters();
+    }
+}

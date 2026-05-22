@@ -1,0 +1,181 @@
+@page "/trade/propose/{TargetUserId}"
+@attribute [Authorize]
+@layout AuthenticatedLayout
+@rendermode InteractiveServer
+
+@using Microsoft.AspNetCore.Identity
+@using StickerVault.Core.Entities
+@using StickerVault.Core.Services
+
+@inject AuthenticationStateProvider AuthenticationStateProvider
+@inject UserManager<ApplicationUser> UserManager
+@inject ICollectionService CollectionService
+@inject ITradeService TradeService
+@inject NavigationManager NavigationManager
+
+<PageTitle>Propose Trade — StickerVault</PageTitle>
+
+<h1>Propose Trade</h1>
+
+@if (targetUser is not null)
+{
+    <p>Trading with: <strong>@targetUser.Email</strong></p>
+
+    <div class="trade-columns">
+        <div class="trade-column">
+            <h3>Stickers you offer</h3>
+            <p class="help-text">Select from your for-trade stickers</p>
+            @if (myForTrade.Count == 0)
+            {
+                <div class="alert-info">You have no stickers marked for trade. Go to <a href="/collection">My Collection</a> to set some.</div>
+            }
+            else
+            {
+                @foreach (var entry in myForTrade)
+                {
+                    var isSelected = offeredItems.ContainsKey(entry.StickerId);
+                    <div class="trade-item @(isSelected ? "selected" : "")">
+                        <label>
+                            <input type="checkbox" checked="@isSelected" @onchange="(e) => ToggleOffered(entry.StickerId, (bool)(e.Value ?? false))" />
+                            #@entry.Sticker.Number — @entry.Sticker.Name
+                            <span class="badge rarity-@entry.Sticker.Rarity.ToString().ToLower()">@entry.Sticker.Rarity</span>
+                            (avail: @entry.ForTradeCount)
+                        </label>
+                        @if (isSelected)
+                        {
+                            <select @bind="offeredItems[entry.StickerId]" class="qty-select">
+                                @for (int i = 1; i <= entry.ForTradeCount; i++)
+                                {
+                                    <option value="@i">@i</option>
+                                }
+                            </select>
+                        }
+                    </div>
+                }
+            }
+        </div>
+
+        <div class="trade-column">
+            <h3>Stickers you request</h3>
+            <p class="help-text">Select from their for-trade stickers</p>
+            @if (theirForTrade.Count == 0)
+            {
+                <div class="alert-info">This user has no stickers available for trade.</div>
+            }
+            else
+            {
+                @foreach (var entry in theirForTrade)
+                {
+                    var isSelected = requestedItems.ContainsKey(entry.StickerId);
+                    <div class="trade-item @(isSelected ? "selected" : "")">
+                        <label>
+                            <input type="checkbox" checked="@isSelected" @onchange="(e) => ToggleRequested(entry.StickerId, (bool)(e.Value ?? false))" />
+                            #@entry.Sticker.Number — @entry.Sticker.Name
+                            <span class="badge rarity-@entry.Sticker.Rarity.ToString().ToLower()">@entry.Sticker.Rarity</span>
+                            (avail: @entry.ForTradeCount)
+                        </label>
+                        @if (isSelected)
+                        {
+                            <select @bind="requestedItems[entry.StickerId]" class="qty-select">
+                                @for (int i = 1; i <= entry.ForTradeCount; i++)
+                                {
+                                    <option value="@i">@i</option>
+                                }
+                            </select>
+                        }
+                    </div>
+                }
+            }
+        </div>
+    </div>
+
+    <div class="card" style="margin-top: 1.5rem;">
+        <div class="form-group">
+            <label>Message (optional)</label>
+            <textarea @bind="tradeMessage" rows="3" class="form-textarea" placeholder="Add a message to your trade proposal..."></textarea>
+        </div>
+        <button class="btn-primary" @onclick="SubmitProposal" disabled="@(!CanSubmit)">Send Proposal</button>
+    </div>
+
+    @if (!string.IsNullOrEmpty(errorMessage))
+    {
+        <div class="alert-info" style="margin-top: 1rem; background: var(--destructive); color: var(--destructive-foreground);">@errorMessage</div>
+    }
+}
+
+@code {
+    [Parameter] public string TargetUserId { get; set; } = "";
+    [SupplyParameterFromQuery(Name = "sticker")] public int? PreselectedSticker { get; set; }
+
+    private string? userId;
+    private ApplicationUser? targetUser;
+    private List<UserStickerEntry> myForTrade = new();
+    private List<UserStickerEntry> theirForTrade = new();
+    private Dictionary<int, int> offeredItems = new();
+    private Dictionary<int, int> requestedItems = new();
+    private string? tradeMessage;
+    private string? errorMessage;
+
+    private bool CanSubmit => offeredItems.Count > 0 && requestedItems.Count > 0;
+
+    protected override async Task OnInitializedAsync()
+    {
+        var authState = await AuthenticationStateProvider.GetAuthenticationStateAsync();
+        var currentUser = await UserManager.GetUserAsync(authState.User);
+        if (currentUser is null) return;
+        userId = currentUser.Id;
+
+        targetUser = await UserManager.FindByIdAsync(TargetUserId);
+        if (targetUser is null) return;
+
+        var myCollection = await CollectionService.GetCollectionAsync(userId);
+        myForTrade = myCollection.Where(e => e.ForTradeCount > 0).ToList();
+
+        var theirCollection = await CollectionService.GetCollectionAsync(TargetUserId);
+        theirForTrade = theirCollection.Where(e => e.ForTradeCount > 0).ToList();
+
+        // Pre-select sticker if specified in query
+        if (PreselectedSticker.HasValue)
+        {
+            var match = theirForTrade.FirstOrDefault(e => e.Sticker.Number == PreselectedSticker.Value);
+            if (match is not null)
+            {
+                requestedItems[match.StickerId] = 1;
+            }
+        }
+    }
+
+    private void ToggleOffered(int stickerId, bool selected)
+    {
+        if (selected)
+            offeredItems[stickerId] = 1;
+        else
+            offeredItems.Remove(stickerId);
+    }
+
+    private void ToggleRequested(int stickerId, bool selected)
+    {
+        if (selected)
+            requestedItems[stickerId] = 1;
+        else
+            requestedItems.Remove(stickerId);
+    }
+
+    private async Task SubmitProposal()
+    {
+        if (userId is null || !CanSubmit) return;
+        errorMessage = null;
+
+        try
+        {
+            var offered = offeredItems.Select(kv => (kv.Key, kv.Value)).ToList();
+            var requested = requestedItems.Select(kv => (kv.Key, kv.Value)).ToList();
+            await TradeService.CreateProposalAsync(userId, TargetUserId, offered, requested, tradeMessage);
+            NavigationManager.NavigateTo("/trade/proposals");
+        }
+        catch (Exception ex)
+        {
+            errorMessage = ex.Message;
+        }
+    }
+}

@@ -1,0 +1,171 @@
+@page "/trade/proposals"
+@attribute [Authorize]
+@layout AuthenticatedLayout
+@rendermode InteractiveServer
+
+@using Microsoft.AspNetCore.Identity
+@using StickerVault.Core.Entities
+@using StickerVault.Core.Services
+
+@inject AuthenticationStateProvider AuthenticationStateProvider
+@inject UserManager<ApplicationUser> UserManager
+@inject ITradeService TradeService
+
+<PageTitle>Trade Proposals — StickerVault</PageTitle>
+
+<h1>Trade Proposals</h1>
+
+<div class="tabs">
+    <button class="tab @(activeTab == "incoming" ? "active" : "")" @onclick='() => activeTab = "incoming"'>
+        Incoming @if (incomingPendingCount > 0) { <span class="badge">@incomingPendingCount</span> }
+    </button>
+    <button class="tab @(activeTab == "outgoing" ? "active" : "")" @onclick='() => activeTab = "outgoing"'>
+        Outgoing
+    </button>
+</div>
+
+@if (proposals is not null)
+{
+    var list = activeTab == "incoming" ? proposals.Incoming : proposals.Outgoing;
+
+    @if (list.Count == 0)
+    {
+        <div class="alert-info" style="margin-top: 1rem;">No @activeTab proposals.</div>
+    }
+    else
+    {
+        @foreach (var proposal in list)
+        {
+            <div class="card" style="margin-top: 1rem;">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <strong>
+                        @if (activeTab == "incoming")
+                        {
+                            <span>From: @proposal.Offerer.Email</span>
+                        }
+                        else
+                        {
+                            <span>To: @proposal.Receiver.Email</span>
+                        }
+                    </strong>
+                    <span class="badge status-@proposal.Status.ToString().ToLower()">@proposal.Status</span>
+                </div>
+
+                <div style="margin-top: 0.75rem; display: flex; gap: 2rem;">
+                    <div>
+                        <strong>Offering:</strong>
+                        @foreach (var item in proposal.Items.Where(i => i.Direction == TradeDirection.Offering))
+                        {
+                            <span class="badge" style="margin-left: 0.25rem;">#@item.Sticker.Number ×@item.Quantity</span>
+                        }
+                    </div>
+                    <div>
+                        <strong>Requesting:</strong>
+                        @foreach (var item in proposal.Items.Where(i => i.Direction == TradeDirection.Requesting))
+                        {
+                            <span class="badge" style="margin-left: 0.25rem;">#@item.Sticker.Number ×@item.Quantity</span>
+                        }
+                    </div>
+                </div>
+
+                @if (!string.IsNullOrEmpty(proposal.Message))
+                {
+                    <p style="margin-top: 0.5rem; color: var(--muted-foreground); font-style: italic;">@proposal.Message</p>
+                }
+
+                <div style="margin-top: 0.5rem; font-size: 0.8rem; color: var(--muted-foreground);">
+                    Created: @proposal.CreatedAt.ToString("g")
+                </div>
+
+                @if (proposal.Status == TradeStatus.Pending)
+                {
+                    <div style="margin-top: 0.75rem; display: flex; gap: 0.5rem;">
+                        @if (activeTab == "incoming")
+                        {
+                            <button class="btn-primary" @onclick="() => AcceptProposal(proposal.Id)">Accept</button>
+                            <button class="btn-secondary" @onclick="() => RejectProposal(proposal.Id)">Reject</button>
+                        }
+                        else
+                        {
+                            <button class="btn-secondary" @onclick="() => CancelProposal(proposal.Id)">Cancel</button>
+                        }
+                    </div>
+                }
+            </div>
+        }
+    }
+}
+
+@if (!string.IsNullOrEmpty(message))
+{
+    <div class="alert-info" style="margin-top: 1rem;">@message</div>
+}
+
+@code {
+    private string? userId;
+    private ProposalsDto? proposals;
+    private string activeTab = "incoming";
+    private int incomingPendingCount;
+    private string? message;
+
+    protected override async Task OnInitializedAsync()
+    {
+        var authState = await AuthenticationStateProvider.GetAuthenticationStateAsync();
+        var user = await UserManager.GetUserAsync(authState.User);
+        if (user is null) return;
+        userId = user.Id;
+        await LoadProposals();
+    }
+
+    private async Task LoadProposals()
+    {
+        if (userId is null) return;
+        proposals = await TradeService.GetProposalsForUserAsync(userId);
+        incomingPendingCount = proposals.Incoming.Count(p => p.Status == TradeStatus.Pending);
+    }
+
+    private async Task AcceptProposal(int proposalId)
+    {
+        if (userId is null) return;
+        try
+        {
+            await TradeService.AcceptProposalAsync(proposalId, userId);
+            message = "Trade accepted! Collections updated.";
+        }
+        catch (Exception ex)
+        {
+            message = $"Error: {ex.Message}";
+        }
+        await LoadProposals();
+    }
+
+    private async Task RejectProposal(int proposalId)
+    {
+        if (userId is null) return;
+        try
+        {
+            await TradeService.RejectProposalAsync(proposalId, userId);
+            message = "Proposal rejected.";
+        }
+        catch (Exception ex)
+        {
+            message = $"Error: {ex.Message}";
+        }
+        await LoadProposals();
+    }
+
+    private async Task CancelProposal(int proposalId)
+    {
+        if (userId is null) return;
+        try
+        {
+            await TradeService.CancelProposalAsync(proposalId, userId);
+            message = "Proposal cancelled.";
+        }
+        catch (Exception ex)
+        {
+            message = $"Error: {ex.Message}";
+        }
+        await LoadProposals();
+    }
+}

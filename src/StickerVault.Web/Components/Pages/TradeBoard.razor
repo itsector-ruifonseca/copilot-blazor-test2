@@ -1,0 +1,99 @@
+@page "/trade"
+@attribute [Authorize]
+@layout AuthenticatedLayout
+@rendermode InteractiveServer
+
+@using Microsoft.AspNetCore.Identity
+@using StickerVault.Core.Services
+
+@inject AuthenticationStateProvider AuthenticationStateProvider
+@inject UserManager<ApplicationUser> UserManager
+@inject ITradeService TradeService
+
+<PageTitle>Trade Board — StickerVault</PageTitle>
+
+<h1>Trade Board</h1>
+<p>Browse stickers available for trade from other collectors.</p>
+
+<div class="filter-bar">
+    <input type="text" placeholder="Search by name or number..." @bind="searchText" @bind:event="oninput" @bind:after="LoadData" class="filter-input" />
+    <select @bind="selectedRarity" @bind:after="LoadData" class="filter-select">
+        <option value="">All Rarities</option>
+        <option value="Common">Common</option>
+        <option value="Uncommon">Uncommon</option>
+        <option value="Rare">Rare</option>
+        <option value="UltraRare">Ultra Rare</option>
+    </select>
+    <label class="filter-toggle">
+        <input type="checkbox" @bind="onlyNeeded" @bind:after="LoadData" /> Only stickers I need
+    </label>
+</div>
+
+@if (tradeableStickers is not null)
+{
+    @if (tradeableStickers.Count == 0)
+    {
+        <div class="alert-info">No stickers match your filters.</div>
+    }
+    else
+    {
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Name</th>
+                    <th>Rarity</th>
+                    <th>Owner</th>
+                    <th>Available</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var sticker in tradeableStickers)
+                {
+                    <tr>
+                        <td>@sticker.Number</td>
+                        <td>@sticker.StickerName</td>
+                        <td><span class="badge rarity-@sticker.Rarity.ToString().ToLower()">@sticker.Rarity</span></td>
+                        <td>@sticker.OwnerEmail</td>
+                        <td>@sticker.ForTradeCount</td>
+                        <td><a href="/trade/propose/@sticker.OwnerUserId?sticker=@sticker.Number" class="btn-primary btn-sm">Propose Trade</a></td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+}
+
+@code {
+    private string? userId;
+    private IReadOnlyList<TradeStickerDto>? tradeableStickers;
+    private string searchText = "";
+    private string selectedRarity = "";
+    private bool onlyNeeded;
+
+    protected override async Task OnInitializedAsync()
+    {
+        var authState = await AuthenticationStateProvider.GetAuthenticationStateAsync();
+        var user = await UserManager.GetUserAsync(authState.User);
+        if (user is null) return;
+        userId = user.Id;
+        await LoadData();
+    }
+
+    private async Task LoadData()
+    {
+        if (userId is null) return;
+
+        Core.Entities.Rarity? rarity = null;
+        if (!string.IsNullOrEmpty(selectedRarity) && Enum.TryParse<Core.Entities.Rarity>(selectedRarity, out var r))
+            rarity = r;
+
+        var filter = new TradeFilter(
+            string.IsNullOrWhiteSpace(searchText) ? null : searchText.Trim(),
+            rarity,
+            onlyNeeded);
+
+        tradeableStickers = await TradeService.GetTradeableStickerListAsync(userId, filter);
+    }
+}

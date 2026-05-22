@@ -1,41 +1,75 @@
 @page "/admin"
+@page "/admin/catalog"
 @attribute [Authorize(Roles = "Admin")]
 @layout AuthenticatedLayout
+@rendermode InteractiveServer
 
-@using Microsoft.AspNetCore.Identity
 @using Microsoft.EntityFrameworkCore
+@using StickerVault.Core.Data
+@using StickerVault.Core.Entities
 
-@inject UserManager<ApplicationUser> UserManager
+@inject AppDbContext Db
 
-<PageTitle>Admin</PageTitle>
+<PageTitle>Sticker Catalog — Admin</PageTitle>
 
-<h1>Admin Panel</h1>
+<h1>Sticker Catalog</h1>
 
 <div class="alert-info">
-    This page is only visible to Admin users.
+    Manage the 200-sticker catalog. Edit names, pictures, rarity, and series.
 </div>
+
+@if (editingSticker is not null)
+{
+    <div class="card" style="margin-bottom: 1.5rem;">
+        <h3>Edit Sticker #@editingSticker.Number</h3>
+        <div class="form-group">
+            <label>Name</label>
+            <input @bind="editingSticker.Name" class="form-input" />
+        </div>
+        <div class="form-group">
+            <label>Picture URL</label>
+            <input @bind="editingSticker.PictureUrl" class="form-input" />
+        </div>
+        <div class="form-group">
+            <label>Series Name</label>
+            <input @bind="editingSticker.SeriesName" class="form-input" />
+        </div>
+        <div class="form-group">
+            <label>Rarity</label>
+            <select @bind="editingSticker.Rarity" class="filter-select">
+                @foreach (var r in Enum.GetValues<Rarity>())
+                {
+                    <option value="@r">@r</option>
+                }
+            </select>
+        </div>
+        <div style="display: flex; gap: 0.5rem;">
+            <button class="btn-primary" @onclick="SaveEdit">Save</button>
+            <button class="btn-secondary" @onclick="CancelEdit">Cancel</button>
+        </div>
+    </div>
+}
 
 <div class="card">
     <table class="data-table">
         <thead>
             <tr>
-                <th>Email</th>
-                <th>Display Name</th>
-                <th>Roles</th>
+                <th>#</th>
+                <th>Name</th>
+                <th>Rarity</th>
+                <th>Series</th>
+                <th>Actions</th>
             </tr>
         </thead>
         <tbody>
-            @foreach (var userInfo in users)
+            @foreach (var sticker in stickers)
             {
                 <tr>
-                    <td>@userInfo.Email</td>
-                    <td>@userInfo.DisplayName</td>
-                    <td>
-                        @foreach (var r in userInfo.Roles)
-                        {
-                            <span class="badge">@r</span>
-                        }
-                    </td>
+                    <td>@sticker.Number</td>
+                    <td>@sticker.Name</td>
+                    <td><span class="badge rarity-@sticker.Rarity.ToString().ToLower()">@sticker.Rarity</span></td>
+                    <td>@sticker.SeriesName</td>
+                    <td><button class="btn-sm" @onclick="() => StartEdit(sticker)">Edit</button></td>
                 </tr>
             }
         </tbody>
@@ -43,27 +77,28 @@
 </div>
 
 @code {
-    private List<UserInfo> users = new();
+    private List<Sticker> stickers = new();
+    private Sticker? editingSticker;
 
     protected override async Task OnInitializedAsync()
     {
-        var allUsers = await UserManager.Users.ToListAsync();
-        foreach (var user in allUsers)
-        {
-            var roles = await UserManager.GetRolesAsync(user);
-            users.Add(new UserInfo
-            {
-                Email = user.Email ?? "",
-                DisplayName = user.DisplayName ?? "",
-                Roles = roles.ToList()
-            });
-        }
+        stickers = await Db.Stickers.OrderBy(s => s.Number).ToListAsync();
     }
 
-    private sealed class UserInfo
+    private void StartEdit(Sticker sticker)
     {
-        public string Email { get; set; } = "";
-        public string DisplayName { get; set; } = "";
-        public List<string> Roles { get; set; } = new();
+        editingSticker = sticker;
+    }
+
+    private async Task SaveEdit()
+    {
+        if (editingSticker is null) return;
+        await Db.SaveChangesAsync();
+        editingSticker = null;
+    }
+
+    private void CancelEdit()
+    {
+        editingSticker = null;
     }
 }

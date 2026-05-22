@@ -4,12 +4,28 @@
 @inject NavigationManager NavigationManager
 @inject AuthenticationStateProvider AuthenticationStateProvider
 
-<PageTitle>Copilot Blazor Template</PageTitle>
+<PageTitle>StickerVault — Collect. Trade. Complete.</PageTitle>
 
 <div class="hero">
-    <h1>Copilot Blazor Template</h1>
-    <p>A minimal, agent-ready Blazor starter with auth</p>
-    <a href="Account/Login" class="btn-primary">Login</a>
+    <h1>🃏 StickerVault</h1>
+    <p>Collect. Trade. Complete.</p>
+
+    <div class="feature-grid">
+        <div class="card">
+            <h3>📋 My Collection</h3>
+            <p>Track all 200 stickers. Mark what you own, see what you're missing.</p>
+        </div>
+        <div class="card">
+            <h3>🔄 Trade Board</h3>
+            <p>Swap your duplicates with other collectors. Find exactly what you need.</p>
+        </div>
+        <div class="card">
+            <h3>📊 Progress</h3>
+            <p>Track your completion percentage and collection stats at a glance.</p>
+        </div>
+    </div>
+
+    <a href="Account/Login" class="btn-primary">Sign In</a>
 </div>
 
 @code {

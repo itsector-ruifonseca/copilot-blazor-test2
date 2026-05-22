@@ -1,31 +1,62 @@
 @page "/dashboard"
 @attribute [Authorize]
 @layout AuthenticatedLayout
+@rendermode InteractiveServer
 
 @using Microsoft.AspNetCore.Identity
+@using StickerVault.Core.Services
 
 @inject AuthenticationStateProvider AuthenticationStateProvider
 @inject UserManager<ApplicationUser> UserManager
+@inject ICollectionService CollectionService
+@inject ITradeService TradeService
 
-<PageTitle>Dashboard</PageTitle>
+<PageTitle>Dashboard — StickerVault</PageTitle>
 
 <h1>Dashboard</h1>
 
-@if (displayName is not null)
+@if (stats is not null)
 {
-    <div class="card" style="margin-bottom: 1.5rem;">
-        <h2>Welcome, @displayName!</h2>
-        <p>Your role: <span class="badge">@role</span></p>
+    <div class="stats-grid">
+        <div class="card">
+            <h3>✅ Owned</h3>
+            <p class="stat-number">@stats.Owned / @stats.Total</p>
+        </div>
+        <div class="card">
+            <h3>❌ Missing</h3>
+            <p class="stat-number">@stats.Missing</p>
+        </div>
+        <div class="card">
+            <h3>📦 Duplicates</h3>
+            <p class="stat-number">@stats.Duplicates</p>
+        </div>
     </div>
 
-    <div class="card">
-        <p>This is where your app content goes. Customize this page for your project.</p>
+    <div class="card" style="margin-top: 1.5rem;">
+        <h3>Collection Progress</h3>
+        <div class="progress-bar">
+            <div class="progress-fill" style="width: @(Math.Round((double)stats.Owned / stats.Total * 100))%"></div>
+        </div>
+        <p class="progress-text">@(Math.Round((double)stats.Owned / stats.Total * 100))% complete</p>
+    </div>
+
+    @if (pendingIncomingCount > 0)
+    {
+        <div class="alert-info" style="margin-top: 1.5rem;">
+            📬 You have <strong>@pendingIncomingCount</strong> pending trade proposal(s)!
+            <a href="/trade/proposals">View proposals</a>
+        </div>
+    }
+
+    <div style="margin-top: 1.5rem; display: flex; gap: 1rem;">
+        <a href="/collection" class="btn-primary">My Collection</a>
+        <a href="/trade" class="btn-primary">Trade Board</a>
     </div>
 }
 
 @code {
-    private string? displayName;
-    private string? role;
+    private CollectionStats? stats;
+    private int pendingIncomingCount;
 
     protected override async Task OnInitializedAsync()
     {
@@ -33,9 +64,10 @@
         var user = await UserManager.GetUserAsync(authState.User);
         if (user is not null)
         {
-            displayName = user.DisplayName;
-            var roles = await UserManager.GetRolesAsync(user);
-            role = roles.FirstOrDefault() ?? "User";
+            stats = await CollectionService.GetCollectionStatsAsync(user.Id);
+            var proposals = await TradeService.GetProposalsForUserAsync(user.Id);
+            pendingIncomingCount = proposals.Incoming.Count(p => p.Status == Core.Entities.TradeStatus.Pending);
         }
     }
+}
 }
