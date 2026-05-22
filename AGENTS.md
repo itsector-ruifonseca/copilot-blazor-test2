@@ -1,18 +1,31 @@
-# AGENTS.md — Copilot Blazor Template
+# AGENTS.md — StickerVault
+
+> Sticker collection management app: collect, trade, complete your album.
 
 ## Project Structure
 
 ```
 ├── src/
 │   ├── StickerVault.Web/     # Blazor Web App (UI + Identity)
-│   └── StickerVault.Core/    # Domain entities, DbContext, data layer
+│   └── StickerVault.Core/    # Domain entities, DbContext, services
 ├── tests/
-│   ├── StickerVault.UnitTests/   # xUnit unit tests
+│   ├── StickerVault.UnitTests/   # xUnit unit tests (19 tests)
 │   └── StickerVault.E2ETests/    # Playwright E2E tests
 ├── docs/                               # Screenshots, demo
 ├── scripts/                            # Dev setup scripts
 └── .github/                            # Workflows, instructions, agents
 ```
+
+## Domain Model
+
+| Entity | Purpose |
+|--------|---------|
+| Sticker | Catalog of 200 collectible stickers (name, number, rarity, picture, series) |
+| UserStickerEntry | Per-user sticker ownership: owned count + for-trade count |
+| TradeProposal | Trade offers between users (Pending/Accepted/Rejected/Cancelled) |
+| TradeProposalItem | Individual stickers in a trade (offering or requesting, with quantity) |
+
+**Rarity distribution**: Common (1–120), Uncommon (121–170), Rare (171–190), UltraRare (191–200)
 
 ## Skills
 

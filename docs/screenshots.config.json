@@ -3,25 +3,34 @@
   "baseUrl": "http://localhost:5177",
   "viewport": { "width": 1280, "height": 720 },
   "credentials": {
-    "admin": { "email": "admin@template.local", "password": "Admin123!" }
+    "admin": { "email": "admin@template.local", "password": "Admin123!" },
+    "user": { "email": "user@template.local", "password": "User123!" }
   },
   "screenshots": [
-    { "name": "landing",   "path": "/" },
-    { "name": "login",     "path": "/Account/Login" },
-    { "name": "dashboard", "path": "/dashboard", "auth": "admin", "waitMs": 2000 },
-    { "name": "admin",     "path": "/admin",     "auth": "admin", "waitMs": 2000 }
+    { "name": "landing",    "path": "/" },
+    { "name": "login",      "path": "/Account/Login" },
+    { "name": "dashboard",  "path": "/dashboard",       "auth": "user", "waitMs": 2000 },
+    { "name": "collection", "path": "/collection",      "auth": "user", "waitMs": 2000 },
+    { "name": "trade-board","path": "/trade",            "auth": "user", "waitMs": 2000 },
+    { "name": "proposals",  "path": "/trade/proposals",  "auth": "user", "waitMs": 2000 },
+    { "name": "admin-catalog", "path": "/admin",         "auth": "admin", "waitMs": 2000 }
   ],
   "demo": {
-    "outputFile": "copilot-blazor-template-demo.webm",
-    "title": "Copilot Blazor Template — Demo",
-    "closing": "Built with GitHub Copilot",
+    "outputFile": "stickervault-demo.webm",
+    "title": "🃏 StickerVault — Demo",
+    "closing": "Collect. Trade. Complete.",
     "steps": [
-      { "banner": "Landing Page — Public, no auth required", "path": "/", "waitMs": 1500 },
+      { "banner": "Landing Page — Collect. Trade. Complete.", "path": "/", "waitMs": 1500 },
       { "banner": "Navigating to Login...", "path": "/Account/Login", "waitMs": 1500 },
-      { "banner": "Logging in as Admin", "action": "login", "auth": "admin", "waitMs": 1000 },
-      { "banner": "Dashboard — Authenticated users only", "waitMs": 2000 },
-      { "banner": "Navigating to Admin Panel...", "path": "/admin", "waitMs": 1000 },
-      { "banner": "Admin Panel — Admin role required", "waitMs": 2000 },
+      { "banner": "Logging in as User", "action": "login", "auth": "user", "waitMs": 1000 },
+      { "banner": "Dashboard — Collection stats", "waitMs": 2000 },
+      { "banner": "My Collection — 200 stickers", "path": "/collection", "waitMs": 2000 },
+      { "banner": "Trade Board — Find stickers to swap", "path": "/trade", "waitMs": 2000 },
+      { "banner": "Trade Proposals — Incoming & Outgoing", "path": "/trade/proposals", "waitMs": 2000 },
+      { "banner": "Logging out...", "action": "logout", "waitMs": 1500 },
+      { "banner": "Logging in as Admin", "path": "/Account/Login", "waitMs": 1000 },
+      { "banner": "Admin login", "action": "login", "auth": "admin", "waitMs": 1000 },
+      { "banner": "Admin Catalog — Manage sticker catalog", "path": "/admin", "waitMs": 2000 },
       { "banner": "Logging out...", "action": "logout", "waitMs": 2000 }
     ]
   }
